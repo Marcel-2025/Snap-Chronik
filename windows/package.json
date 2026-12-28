@@ -1,0 +1,95 @@
+{
+  "name": "snapchronik",
+  "productName": "Snap Chronik",
+  "version": "1.5.0",
+  "description": "Snap Chronik – deine lokale Foto-Chronik für Snapchat-Memories, Google-Fotos-Exporte und Foto-Ordner",
+  "main": "main.js",
+  "author": "Flondy Dev.",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "start:premium": "set SC_PREMIUM_DEV=1&& electron .",
+    "start:store": "set SC_STORE_TEST=1&& electron .",
+    "test": "node tests/selftest.js",
+    "build:win": "electron-builder --win nsis portable",
+    "build:dir": "electron-builder --win dir",
+    "build:msix": "electron-builder --win appx --config electron-builder.msix.json --publish never",
+    "postbuild:msix": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File tests/Validate-MsixLayout.ps1"
+  },
+  "dependencies": {
+    "exifr": "7.1.3",
+    "piexifjs": "1.0.6"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8",
+    "pe-library": "^1.0.1",
+    "resedit": "^2.0.3"
+  },
+  "build": {
+    "appId": "dev.flondy.snap",
+    "productName": "Snap Chronik",
+    "copyright": "Copyright © 2026 Flondy Dev.",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**",
+      "renderer/**",
+      "package.json",
+      "!tests/**",
+      "!store/**"
+    ],
+    "extraResources": [],
+    "win": {
+      "icon": "build/icon.ico",
+      "executableName": "SnapChronik",
+      "artifactName": "SnapChronik-${version}-${os}.${ext}",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Snap Chronik",
+      "artifactName": "SnapChronik-Setup-${version}.exe",
+      "language": "1031"
+    },
+    "portable": {
+      "artifactName": "SnapChronik-Portable-${version}.exe"
+    },
+    "appx": {
+      "identityName": "FlondyDev.MemoChronik",
+      "publisher": "CN=AA8187E4-77C4-4C48-A130-3B0717F7179E",
+      "publisherDisplayName": "Flondy Dev.",
+      "applicationId": "MemoChronik",
+      "displayName": "Snap Chronik – Foto-Chronik",
+      "backgroundColor": "#FFC400",
+      "languages": [
+        "de-DE",
+        "en-US"
+      ]
+    },
+    "publish": null,
+    "afterPack": "build/afterPack.js"
+  }
+}

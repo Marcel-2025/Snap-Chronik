@@ -1,0 +1,160 @@
+Gratuit
+Gratuit et Premium
+Vue complète
+groupes de doublons
+Boutons plus grands pour tablettes
+Plus grands d’abord
+Partage vers le téléphone arrêté
+Galerie du téléphone
+Définir le lieu de domicile
+Clair
+Automne
+Aujourd’hui
+Aucun souvenir des années précédentes aujourd’hui.
+Pas de snaps ici
+Tout est en ordre ici.
+Aide
+Moi
+Afficher dans le fil
+Le lien contient une clé : sans elle, les autres appareils du réseau ne voient rien. Actif jusqu’à ce que tu l’arrêtes ou fermes Snap Chronik.
+Afficher dans le dossier
+Aucune photo avec lieu dans cette bibliothèque.
+Aucune donnée Snapchat dans cette bibliothèque.
+Il n’y a pas encore d’export dans cette bibliothèque.
+Infos
+Instagram
+Instagram, Facebook et Snapchat : qui ne te suit pas en retour, qui s’est désabonné, toutes les discussions et données, CSV
+Instagram, Facebook et Snapchat : tout ce que contient ton export.
+Année
+Années, jours de la semaine, heure de la journée, sources des dates
+Rétrospective de l’année
+Rétrospective « Wrapped »
+N’importe quel dossier
+Annuel
+Taille des vignettes
+Remplir les vignettes
+Café
+Calendrier
+Calendrier avec carte de chaleur
+Carte
+Achat non finalisé (code {0}).
+Acheter
+Pas de date
+Retirer des favoris
+Aucun lieu enregistré
+Aucun
+Aucune discussion dans l’export.
+Aucun doublon trouvé.
+Aucune photo ce jour-là.
+Aucune photo avec lieu.
+Aucune vidéo dans cette sélection.
+Aucune adresse Wi-Fi/LAN trouvée.
+Aucun dossier nommé : les albums sont créés à partir de noms de dossiers comme « Vacances au lac de Garde (juillet 2019) ».
+Fleur de cerisier
+Kodak Gold
+Commentaires
+Espace Comptes → Tes informations et autorisations → Télécharger tes informations (HTML ou JSON, « Depuis le début »).
+Compte
+Compte créé
+Les achats sont disponibles dans la version Microsoft Store de Snap Chronik. Cette version d’installation/portable contient toutes les fonctions gratuites.
+Achats restaurés
+Restaurer les achats
+grain et cadres
+Désabonnements récents (par toi)
+Volume
+Espace
+Espace : diaporama
+Lien non reconnu : saisis le lien de « Vers le téléphone » affiché sur le PC.
+Listes
+C’est parti
+Supprimer
+Plus
+Plusieurs bibliothèques
+Ma position
+Mes albums
+Ouvrir le Microsoft Store
+Mélanger
+Scanne avec l’appareil photo du téléphone (même Wi-Fi que ce PC). Windows peut demander une fois l’accès au réseau : choisis « Autoriser ».
+Minuit
+Minuit, Océan, Aurore, Néon, Fleur de cerisier … et ta propre couleur d’accent
+Minuit, Océan, Aurore, Pastel, Mono, Café … et ta propre couleur d’accent
+Mois
+Mois (carte de chaleur)
+Mensuel
+Mono
+NOUVEAU
+Messages
+Nom
+Nom (A–Z)
+Nom du nouvel album
+Rechercher un nom …
+Nom, p. ex. Vacances 2024
+Nature
+Néon
+Relire
+Nouveaux abonnés
+Nouveaux abonnés par an
+Nouveaux amis
+Nouveaux amis par an
+Les images et vidéos nouvelles ou supprimées apparaissent d’elles-mêmes, sans relire.
+Afficher tout de suite les fichiers nouveaux, modifiés et supprimés, sans relire
+Nouvel album
+Plus récents d’abord
+Plus amis
+Rien trouvé.
+Pas encore de favoris
+Favoris uniquement
+Vidéos uniquement
+Seul l’album est supprimé : tes photos et vidéos sont conservées.
+Demandes en attente
+Sans autorisation, la galerie ne peut pas être lue.
+Carte en ligne
+Dossier
+Garder les dossiers à jour automatiquement
+Ajouter un dossier
+Changer de dossier
+Recherche dans les dossiers
+Choisir un dossier
+Dossier « La date ne correspond pas »
+Dossier : 
+Nom de dossier (estimé)
+Rechercher un lieu …
+lieux
+Océan
+PC injoignable. Même Wi-Fi ? « Vers le téléphone » lancé sur le PC ?
+PC, tablette ou deuxième écran comme cadre photo numérique avec horloge
+Ne correspond pas au dossier
+Pastel
+Pause
+Personnes
+clique sur une épingle pour les détails
+touche une épingle
+Lecture/pause (Espace, K)
+Polaroid
+Les prix viennent de Google Play. Les abonnements se renouvellent automatiquement et peuvent être résiliés à tout moment dans Google Play.
+Débloquer Premium
+Par an
+Vérifier
+Réparer
+La réparation fonctionne pour les bibliothèques de dossiers (avec droit d’écriture).
+Réparer, copier en classant et doublons sont disponibles dans l’application de bureau.
+Rétro + Néon + Nature, 9 designs
+Arrondis
+Souvenirs
+Design de saison
+Designs de saison
+Sable
+Glisser
+Fermer
+Écrit la date de prise de vue dans {0} fichiers JPG. Les images elles-mêmes ne changent pas.
+Écrit la date de prise de vue dans {0} fichiers JPG. Une sauvegarde de chaque fichier est créée avant, la date du fichier reste la même.
+Capture d’écran
+Capture d’écran (P)
+Capture d’écran enregistrée
+Capture d’écran enregistrée (Images/Snap Chronik)
+Capture d’écran enregistrée : {0}
+Capture d’écran impossible
+Depuis
+Depuis le dernier export ({0})
+Boutique
+Vois la même semaine de chaque année côte à côte.

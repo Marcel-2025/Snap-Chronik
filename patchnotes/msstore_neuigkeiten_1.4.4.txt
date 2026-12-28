@@ -1,0 +1,55 @@
+[de-DE]
+Neu in 1.4.4:
+• Privater Bereich löscht nichts mehr: Bilder und Videos bleiben in ihrem Ordner auf dem PC und werden nur in Snap Chronik ausgeblendet
+• Privat gut sichtbar als Chip in Fotos, optional mit PIN
+• Wieder in Fotos zeigen, auch mehrere auf einmal
+• Mehr Apps von Flondy Dev. jetzt gut sichtbar in Seitenleiste, Kopfzeile und Einstellungen: alle PC Apps mit direktem Link in den Microsoft Store
+
+[en-US]
+New in 1.4.4:
+• Private area no longer deletes anything: photos and videos stay in their folder on your PC and are only hidden in Snap Chronik
+• Private is easy to find as a chip in Photos, optional PIN
+• Show in Photos again, several at once too
+• More apps by Flondy Dev. now clearly visible in the sidebar, header and settings: all PC apps with a direct link to the Microsoft Store
+
+[es-ES]
+Novedades de 1.4.4:
+• El área privada ya no elimina nada: fotos y vídeos siguen en su carpeta del PC y solo se ocultan en Snap Chronik
+• Privado bien visible como chip en Fotos, PIN opcional
+• Mostrar de nuevo en Fotos, también varios a la vez
+• Más apps de Flondy Dev. ahora bien visible en la barra lateral, la cabecera y los ajustes: todas las apps de PC con enlace directo a Microsoft Store
+
+[fr-FR]
+Nouveautés 1.4.4 :
+• L'espace privé ne supprime plus rien : photos et vidéos restent dans leur dossier sur le PC et sont seulement masquées dans Snap Chronik
+• Privé bien visible en chip dans Photos, PIN facultatif
+• Réafficher dans Photos, plusieurs à la fois aussi
+• Plus d'apps de Flondy Dev. bien visible dans la barre latérale, l'en tête et les réglages : toutes les apps PC avec lien direct vers le Microsoft Store
+
+[it-IT]
+Novità 1.4.4:
+• L'area privata non elimina più nulla: foto e video restano nella loro cartella sul PC e vengono solo nascosti in Snap Chronik
+• Privato ben visibile come chip in Foto, PIN facoltativo
+• Mostra di nuovo in Foto, anche più elementi insieme
+• Altre app di Flondy Dev. ora ben visibili nella barra laterale, nell'intestazione e nelle impostazioni: tutte le app per PC con link diretto al Microsoft Store
+
+[nl-NL]
+Nieuw in 1.4.4:
+• Het privé gedeelte verwijdert niets meer: foto's en video's blijven in hun map op de pc en worden alleen in Snap Chronik verborgen
+• Privé goed zichtbaar als chip in Foto's, optionele pincode
+• Weer in Foto's tonen, ook meerdere tegelijk
+• Meer apps van Flondy Dev. nu goed zichtbaar in zijbalk, kopregel en instellingen: alle pc apps met directe link naar de Microsoft Store
+
+[pl-PL]
+Nowość w 1.4.4:
+• Strefa prywatna niczego już nie usuwa: zdjęcia i filmy zostają w swoim folderze na PC i są tylko ukryte w Snap Chronik
+• Prywatne dobrze widoczne jako przycisk w Zdjęciach, opcjonalny PIN
+• Pokaż znowu w Zdjęciach, także kilka naraz
+• Więcej aplikacji Flondy Dev. teraz dobrze widoczne w pasku bocznym, nagłówku i ustawieniach: wszystkie aplikacje na PC z linkiem do Microsoft Store
+
+[pt-PT]
+Novidades 1.4.4:
+• A área privada já não elimina nada: fotos e vídeos ficam na sua pasta no PC e só ficam ocultos no Snap Chronik
+• Privado bem visível como chip em Fotos, PIN opcional
+• Mostrar de novo em Fotos, também vários de uma vez
+• Mais apps da Flondy Dev. agora bem visíveis na barra lateral, no cabeçalho e nas definições: todas as apps para PC com link direto para a Microsoft Store

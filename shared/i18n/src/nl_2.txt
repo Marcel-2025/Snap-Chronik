@@ -1,0 +1,160 @@
+Gratis
+Gratis en Premium
+Volledige weergave
+groepen duplicaten
+Grotere knoppen voor tablets
+Grootste eerst
+Delen met telefoon gestopt
+Telefoongalerij
+Woonplaats instellen
+Licht
+Herfst
+Vandaag
+Vandaag zijn er geen herinneringen uit eerdere jaren.
+Hier zijn geen snaps
+Hier is alles in orde.
+Hulp
+Ik
+In feed tonen
+De link bevat een sleutel: zonder die sleutel zien andere apparaten in het netwerk niets. Blijft actief tot je stopt of Snap Chronik sluit.
+In map tonen
+In deze bibliotheek zijn geen foto’s met locatie.
+In deze bibliotheek zijn geen Snapchat-gegevens.
+In deze bibliotheek is nog geen export.
+Info
+Instagram
+Instagram, Facebook en Snapchat: wie volgt je niet terug, wie is ontvolgd, alle chats en gegevens, CSV
+Instagram, Facebook en Snapchat: alles wat in je export zit.
+Jaar
+Jaren, weekdagen, tijdstip, datumbronnen
+Jaaroverzicht
+Jaaroverzicht ‘Wrapped’
+Elke map
+Jaarlijks
+Tegelgrootte
+Tegels vullen
+Koffie
+Kalender
+Kalender met heatmap
+Kaart
+Aankoop niet voltooid (code {0}).
+Kopen
+Geen datum
+Geen favoriet meer
+Geen locatie opgeslagen
+Geen
+Geen chats in de export.
+Geen duplicaten gevonden.
+Geen foto’s op deze dag.
+Geen foto’s met locatie.
+Geen video’s in deze selectie.
+Geen wifi-/LAN-adres gevonden.
+Geen benoemde mappen: albums ontstaan uit mapnamen zoals ‘Vakantie aan het Gardameer (juli 2019)’.
+Kersenbloesem
+Kodak Gold
+Reacties
+Accountcentrum → Je gegevens en machtigingen → Je gegevens downloaden (HTML of JSON, ‘Hele periode’).
+Account
+Account aangemaakt
+Aankopen zijn beschikbaar in de Microsoft Store-versie van Snap Chronik. Deze installatie-/portable versie bevat alle gratis functies.
+Aankopen hersteld
+Aankopen herstellen
+korrel en lijsten
+Onlangs ontvolgd (door jou)
+Volume
+Spatie
+Spatie: diavoorstelling
+Link niet herkend: voer de link uit ‘Naar je telefoon’ op de pc in.
+Lijsten
+Aan de slag
+Verwijderen
+Meer
+Meerdere bibliotheken
+Mijn locatie
+Mijn albums
+Microsoft Store openen
+Shuffle
+Scan met de camera van je telefoon (hetzelfde wifi als deze pc). Windows vraagt misschien één keer om netwerktoegang: kies ‘Toestaan’.
+Middernacht
+Middernacht, Oceaan, Aurora, Neon, Kersenbloesem … en je eigen accentkleur
+Middernacht, Oceaan, Aurora, Pastel, Mono, Koffie … en je eigen accentkleur
+Maand
+Maanden (heatmap)
+Maandelijks
+Mono
+NIEUW
+Berichten
+Naam
+Naam (A–Z)
+Naam van het nieuwe album
+Naam zoeken …
+Naam, bijv. Vakantie 2024
+Natuur
+Neon
+Opnieuw inlezen
+Nieuwe volgers
+Nieuwe volgers per jaar
+Nieuwe vrienden
+Nieuwe vrienden per jaar
+Nieuwe of verwijderde foto’s en video’s verschijnen vanzelf, zonder opnieuw in te lezen.
+Nieuwe, gewijzigde en verwijderde bestanden meteen tonen, zonder opnieuw in te lezen
+Nieuw album
+Nieuwste eerst
+Niet meer bevriend
+Niets gevonden.
+Nog geen favorieten
+Alleen favorieten
+Alleen video’s
+Alleen het album wordt verwijderd: je foto’s en video’s blijven bewaard.
+Openstaande verzoeken
+Zonder toestemming kan de galerij niet worden gelezen.
+Online kaart
+Map
+Mappen automatisch bijwerken
+Map toevoegen
+Map wisselen
+Mappen worden doorzocht
+Map kiezen
+Map ‘Datum klopt niet’
+Map: 
+Mapnaam (geschat)
+Plaats zoeken …
+plaatsen
+Oceaan
+Pc niet bereikbaar. Hetzelfde wifi? ‘Naar je telefoon’ gestart op de pc?
+Pc, tablet of tweede scherm als digitale fotolijst met klok
+Past niet bij de map
+Pastel
+Pauze
+Personen
+klik op een speld voor details
+tik op een speld
+Afspelen/pauze (spatie, K)
+Polaroid
+Prijzen komen van Google Play. Abonnementen worden automatisch verlengd en zijn altijd opzegbaar in Google Play.
+Premium ontgrendelen
+Per jaar
+Controleren
+Repareren
+Repareren werkt voor mapbibliotheken (met schrijfrechten).
+Repareren, gesorteerd kopiëren en duplicaten zijn beschikbaar in de desktop-app.
+Retro + Neon + Natuur, 9 designs
+Rond
+Herinneringen
+Seizoensdesign
+Seizoensdesigns
+Zand
+Schuiven
+Sluiten
+Schrijft de opnamedatum in {0} JPG-bestanden. De foto’s zelf blijven ongewijzigd.
+Schrijft de opnamedatum in {0} JPG-bestanden. Eerst wordt van elk bestand een back-up gemaakt, de bestandsdatum blijft hetzelfde.
+Schermafbeelding
+Schermafbeelding (P)
+Schermafbeelding opgeslagen
+Schermafbeelding opgeslagen (Afbeeldingen/Snap Chronik)
+Schermafbeelding opgeslagen: {0}
+Schermafbeelding niet mogelijk
+Sinds
+Sinds de laatste export ({0})
+Winkel
+Bekijk dezelfde week van elk jaar naast elkaar.

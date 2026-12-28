@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFFC00">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' sc: data: blob:; img-src 'self' sc: data: blob: https://tile.openstreetmap.org https://flondy.github.io; media-src 'self' sc: data: blob: https://flondy.github.io; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' sc: https://tile.openstreetmap.org https://flondy.github.io">
+<title>Snap Chronik</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="logo"><div class="mk"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7z"/></svg></div><div class="tx">Snap Chronik<small id="libcount"></small></div></div>
+    <div class="libsel"><button id="libbtn" title="Ordner wechseln"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg><span id="libname">–</span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5z"/></svg></button></div>
+    <input id="q" autocomplete="off">
+    <div class="chips" id="chips"></div>
+    <div class="sp"></div>
+    <span class="chip" id="tilesize" title="Kachelgröße">⊞</span>
+    <button class="mahead" data-act="moreapps" id="mahead">✨ <span>Flondy Apps</span></button>
+    <span id="probadge"></span>
+  </header>
+  <nav id="nav"></nav>
+  <main>
+    <div class="view" id="v-feed"><div id="feed"></div><div id="scrub"><div class="lbl"></div></div></div>
+    <div class="view" id="v-cal"><div class="pad" id="cal"></div></div>
+    <div class="view" id="v-back"><div class="pad" id="back"></div></div>
+    <div class="view" id="v-chron"><div class="pad" id="chron"></div></div>
+    <div class="view" id="v-map"><div id="mapwrap"><div id="mapbar"></div><div style="position:relative;flex:1;display:flex"><canvas id="mapc"></canvas><div class="attr" id="mapattr"></div></div></div></div>
+    <div class="view" id="v-favs"><div class="pad" id="favs"></div></div>
+    <div class="view" id="v-albums"><div class="pad" id="albums"></div></div>
+    <div class="view" id="v-check"><div class="pad" id="check"></div></div>
+    <div class="view" id="v-stats"><div class="pad" id="stats"></div></div>
+    <div class="view" id="v-snap"><div class="pad" id="snap"></div></div>
+    <div class="view" id="v-social"><div class="pad" id="social"></div></div>
+    <div class="view" id="v-shop"><div class="pad" id="shop"></div></div>
+    <div class="view" id="v-settings"><div class="pad" id="settings"></div></div>
+  </main>
+</div>
+<div id="lb"><div class="stage"><div class="prog"></div><div class="top" id="lbtop"></div><button class="ib nv l" id="lbprev"><svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg></button><div class="media" id="lbmedia"></div><button class="ib nv r" id="lbnext"><svg viewBox="0 0 24 24"><path d="M8.6 16.6 10 18l6-6-6-6-1.4 1.4 4.6 4.6z"/></svg></button></div><aside id="lbaside"></aside></div>
+<div id="wrapped"></div>
+<div id="frame"></div>
+<div id="previewbar"></div>
+<canvas id="confetti"></canvas>
+<script src="lib/i18n.js"></script>
+<script src="lib/lang/es.js"></script>
+<script src="lib/lang/fr.js"></script>
+<script src="lib/lang/it.js"></script>
+<script src="lib/lang/nl.js"></script>
+<script src="lib/lang/pl.js"></script>
+<script src="lib/lang/pt.js"></script>
+<script src="lib/core.js"></script>
+<script src="lib/quest.js"></script>
+<script src="lib/guide.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/api.js"></script>
+<script src="lib/vplayer.js"></script>
+<script src="app.js"></script>
+<script src="share.js"></script>
+<script src="quest.js"></script>
+<script src="guide_ui.js"></script>
+<script src="private.js"></script>
+<script src="moreapps.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<de-DE>
+Snap Chronik 1.2.3
+• In der Großansicht wischst du jetzt wie gewohnt nach links und rechts zum nächsten und vorigen Bild – auch bei Videos
+• Zoomen mit zwei Fingern oder Doppeltippen, verschieben im gezoomten Bild; am Bildrand geht es zum nächsten Foto
+• Videos: Tippen zeigt Wiedergabe und Zeitleiste
+</de-DE>
+<en-US>
+Snap Chronik 1.2.3
+• In the viewer you can now swipe left and right to the next and previous picture – videos too
+• Zoom with two fingers or a double tap, pan while zoomed; at the edge you move on to the next photo
+• Videos: tap to show play and the timeline
+</en-US>

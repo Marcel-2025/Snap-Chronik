@@ -1,0 +1,226 @@
+{
+ "checked": "2026-12-12",
+ "source": "apps.microsoft.com Herausgeber Flondy Dev. und play.google.com Entwicklerseite",
+ "apps": [
+  {
+   "name": "Snap Chronik",
+   "icon": "9p41qxnd4dgm.webp",
+   "game": false,
+   "ms": "9P41QXND4DGM",
+   "play": "dev.flondy.snap"
+  },
+  {
+   "name": "Live Wallpaper Studio",
+   "icon": "9nl454v88vhw.webp",
+   "game": false,
+   "ms": "9NL454V88VHW",
+   "play": "dev.flondy.wallpapers"
+  },
+  {
+   "name": "Lingo Pro",
+   "icon": "9nw23nj6s3w8.webp",
+   "game": false,
+   "ms": "9NW23NJ6S3W8",
+   "play": "dev.flondy.lingo.pro"
+  },
+  {
+   "name": "DiskAtlas",
+   "icon": "9p677pxf0bl2.webp",
+   "game": false,
+   "ms": "9P677PXF0BL2",
+   "play": "dev.flondy.diskatlas"
+  },
+  {
+   "name": "GX Launcher",
+   "icon": "9mz1w8nwj3hd.webp",
+   "game": false,
+   "ms": "9MZ1W8NWJ3HD",
+   "play": "dev.flondy.gxlauncher"
+  },
+  {
+   "name": "Alltags Kompass",
+   "icon": "9p48h4s1t8b1.webp",
+   "game": false,
+   "ms": "9P48H4S1T8B1",
+   "play": "dev.flondy.alltagskompass"
+  },
+  {
+   "name": "App Vault",
+   "icon": "9n8dngsw357l.webp",
+   "game": false,
+   "ms": "9N8DNGSW357L",
+   "play": "dev.flondy.AV"
+  },
+  {
+   "name": "CineWave",
+   "icon": "9nphzt4d98jr.webp",
+   "game": false,
+   "ms": "9NPHZT4D98JR",
+   "play": "dev.flondy.cinewave"
+  },
+  {
+   "name": "Dayora Studio",
+   "icon": "9nkjdkxjzt6w.webp",
+   "game": false,
+   "ms": "9NKJDKXJZT6W",
+   "play": "dev.flondy.dayora"
+  },
+  {
+   "name": "EMA Mind",
+   "icon": "9pp8xzmqgzqn.webp",
+   "game": false,
+   "ms": "9PP8XZMQGZQN",
+   "play": "dev.flondy.emamind"
+  },
+  {
+   "name": "Fachkunde Pro",
+   "icon": "9n3184kslr5g.webp",
+   "game": false,
+   "ms": "9N3184KSLR5G"
+  },
+  {
+   "name": "Geburtstage",
+   "icon": "9nvk1mkpn93h.webp",
+   "game": false,
+   "ms": "9NVK1MKPN93H",
+   "play": "dev.flondy.geburtstage"
+  },
+  {
+   "name": "Lumina Studio AI",
+   "icon": "9p23stsg6p72.webp",
+   "game": false,
+   "ms": "9P23STSG6P72",
+   "play": "dev.flondy.lumina"
+  },
+  {
+   "name": "Notizen & Listen",
+   "icon": "9phgvpzmm3hd.webp",
+   "game": false,
+   "ms": "9PHGVPZMM3HD",
+   "play": "dev.flondy.mynotes"
+  },
+  {
+   "name": "Russisch täglich",
+   "icon": "9nlbswxwl9wv.webp",
+   "game": false,
+   "ms": "9NLBSWXWL9WV",
+   "play": "dev.flondy.russisch"
+  },
+  {
+   "name": "Trainora",
+   "icon": "9p8n2rsk0x5p.webp",
+   "game": false,
+   "ms": "9P8N2RSK0X5P"
+  },
+  {
+   "name": "MedTracker Pro",
+   "icon": "9p0dzhn4mld0.webp",
+   "game": false,
+   "ms": "9P0DZHN4MLD0",
+   "play": "dev.flondy.medtracker"
+  },
+  {
+   "name": "Velvet Hearts",
+   "icon": "9n24knv3443j.webp",
+   "game": true,
+   "ms": "9N24KNV3443J",
+   "play": "dev.flondy.velvethearts"
+  },
+  {
+   "name": "Riff",
+   "icon": "riff.webp",
+   "game": false,
+   "play": "dev.flondy.riff"
+  },
+  {
+   "name": "WebStudio Pro",
+   "icon": "webstudio.webp",
+   "game": false,
+   "play": "dev.flondy.webstudio"
+  },
+  {
+   "name": "Sound Wave",
+   "icon": "sw.webp",
+   "game": false,
+   "play": "dev.flondy.SW"
+  },
+  {
+   "name": "Tresor Pro",
+   "icon": "tresor.webp",
+   "game": false,
+   "play": "dev.flondy.tresor"
+  },
+  {
+   "name": "AI Trade Lab",
+   "icon": "aitradelab.webp",
+   "game": false,
+   "play": "dev.flondy.aitradelab"
+  },
+  {
+   "name": "Hexora",
+   "icon": "hexora.webp",
+   "game": false,
+   "play": "dev.flondy.hexora"
+  },
+  {
+   "name": "Flondy Malbuch",
+   "icon": "malbuch.webp",
+   "game": false,
+   "play": "dev.flondy.malbuch"
+  },
+  {
+   "name": "Screenshot Sorting Pro",
+   "icon": "screenshotsortingpro.webp",
+   "game": false,
+   "play": "dev.flondy.screenshotsortingpro"
+  },
+  {
+   "name": "LED Taschenlampe Pro",
+   "icon": "mylamp.webp",
+   "game": false,
+   "play": "dev.flondy.mylamp"
+  },
+  {
+   "name": "Check Your Love",
+   "icon": "checkyourlove.webp",
+   "game": false,
+   "play": "dev.flondy.checkyourlove"
+  },
+  {
+   "name": "Weihnachtszauber",
+   "icon": "weihnachtszauber.webp",
+   "game": true,
+   "play": "dev.flondy.weihnachtszauber"
+  },
+  {
+   "name": "Pumpkin Hollow",
+   "icon": "pumpkinhollow.webp",
+   "game": true,
+   "play": "dev.flondy.pumpkinhollow"
+  },
+  {
+   "name": "Metro Dash",
+   "icon": "metrodash.webp",
+   "game": true,
+   "play": "dev.flondy.MetroDash"
+  },
+  {
+   "name": "Drop It",
+   "icon": "drop.webp",
+   "game": true,
+   "play": "dev.flondy.drop"
+  },
+  {
+   "name": "Basketball Pro",
+   "icon": "basketball.webp",
+   "game": true,
+   "play": "dev.flondy.Basketball"
+  },
+  {
+   "name": "Wembi",
+   "icon": "wembi.webp",
+   "game": true,
+   "play": "dev.flondy.wembi"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+Memo Chronik 1.1.0 – first release
+• Snapchat Memories, gallery and photo folders as a timeline
+• Feed, calendar, timeline, flashbacks, offline map, albums, search
+• Date checker finds misfiled photos
+• For phone and tablet, portrait and landscape
+• 25 skins with a 30-second preview
+• Premium: year in review, then & now, photo frame, fix dates, duplicates and more
+• Fully offline, no account

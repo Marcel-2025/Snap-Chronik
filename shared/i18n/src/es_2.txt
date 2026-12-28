@@ -1,0 +1,160 @@
+Gratis
+Gratis y Premium
+Vista completa
+grupos de duplicados
+Botones más grandes para tabletas
+Más grandes primero
+Compartir con el móvil detenido
+Galería del móvil
+Fijar lugar de residencia
+Claro
+Otoño
+Hoy
+Hoy no hay recuerdos de años anteriores.
+Aquí no hay snaps
+Aquí todo está en orden.
+Ayuda
+Yo
+Mostrar en el feed
+El enlace contiene una clave: sin ella, otros dispositivos de la red no ven nada. Funciona hasta que lo detengas o cierres Snap Chronik.
+Mostrar en la carpeta
+En esta biblioteca no hay fotos con ubicación.
+En esta biblioteca no hay datos de Snapchat.
+Todavía no hay ninguna exportación en esta biblioteca.
+Info
+Instagram
+Instagram, Facebook y Snapchat: quién no te sigue de vuelta, quién dejó de seguirte, todos los chats y datos, CSV
+Instagram, Facebook y Snapchat: todo lo que contiene tu exportación.
+Año
+Años, días de la semana, hora del día, origen de las fechas
+Resumen del año
+Resumen anual «Wrapped»
+Cualquier carpeta
+Anual
+Tamaño de las miniaturas
+Rellenar miniaturas
+Café
+Calendario
+Calendario con mapa de calor
+Mapa
+Compra no completada (código {0}).
+Comprar
+Sin fecha
+Quitar favorito
+Ninguna ubicación guardada
+Ninguno
+No hay chats en la exportación.
+No se han encontrado duplicados.
+No hay fotos en este día.
+No hay fotos con ubicación.
+No hay vídeos en esta selección.
+No se ha encontrado ninguna dirección wifi/LAN.
+No hay carpetas con nombre: los álbumes se crean a partir de nombres de carpeta como «Vacaciones en el lago de Garda (julio 2019)».
+Flor de cerezo
+Kodak Gold
+Comentarios
+Centro de cuentas → Tu información y permisos → Descargar tu información (HTML o JSON, «Desde el principio»).
+Cuenta
+Cuenta creada
+Las compras están disponibles en la versión de Snap Chronik de Microsoft Store. Esta versión de instalación/portable incluye todas las funciones gratuitas.
+Compras restauradas
+Restaurar compras
+grano y marcos
+Dejaste de seguir hace poco
+Volumen
+Espacio
+Espacio: presentación
+Enlace no reconocido: introduce el enlace de «Al móvil» que aparece en el PC.
+Listas
+¡Vamos!
+Eliminar
+Más
+Varias bibliotecas
+Mi ubicación
+Mis álbumes
+Abrir Microsoft Store
+Mezclar
+Escanea con la cámara del móvil (misma wifi que este PC). Puede que Windows pida una vez permiso de acceso a la red: elige «Permitir».
+Medianoche
+Medianoche, Océano, Aurora, Neón, Flor de cerezo … y tu propio color de acento
+Medianoche, Océano, Aurora, Pastel, Mono, Café … y tu propio color de acento
+Mes
+Meses (mapa de calor)
+Mensual
+Mono
+NUEVO
+Mensajes
+Nombre
+Nombre (A–Z)
+Nombre del nuevo álbum
+Buscar nombre …
+Nombre, p. ej. Vacaciones 2024
+Naturaleza
+Neón
+Volver a leer
+Nuevos seguidores
+Nuevos seguidores por año
+Nuevos amigos
+Nuevos amigos por año
+Las imágenes y vídeos nuevos o eliminados aparecen solos, sin volver a leer.
+Mostrar al instante archivos nuevos, modificados y eliminados, sin volver a leer
+Nuevo álbum
+Más recientes primero
+Ya no sois amigos
+No se ha encontrado nada.
+Aún no hay favoritos
+Solo favoritos
+Solo vídeos
+Solo se elimina el álbum: tus fotos y vídeos se conservan.
+Solicitudes pendientes
+Sin permiso no se puede leer la galería.
+Mapa en línea
+Carpeta
+Mantener las carpetas actualizadas automáticamente
+Añadir carpeta
+Cambiar de carpeta
+Buscando en las carpetas
+Elegir carpeta
+Carpeta «La fecha no coincide»
+Carpeta: 
+Nombre de carpeta (estimada)
+Buscar lugar …
+lugares
+Océano
+No se puede acceder al PC. ¿Misma wifi? ¿Has iniciado «Al móvil» en el PC?
+PC, tableta o segunda pantalla como marco de fotos digital con reloj
+No coincide con la carpeta
+Pastel
+Pausa
+Personas
+haz clic en un pin para ver detalles
+toca un pin
+Reproducir/pausa (espacio, K)
+Polaroid
+Los precios vienen de Google Play. Las suscripciones se renuevan automáticamente y se pueden cancelar en cualquier momento en Google Play.
+Desbloquear Premium
+Al año
+Comprobar
+Reparar
+La reparación funciona en bibliotecas de carpetas (con permiso de escritura).
+Reparar, copiar ordenado y duplicados están disponibles en la app de escritorio.
+Retro + Neón + Naturaleza, 9 diseños
+Redondeadas
+Recuerdos
+Diseño de temporada
+Diseños de temporada
+Arena
+Deslizar
+Cerrar
+Escribe la fecha de captura en {0} archivos JPG. Las imágenes en sí no cambian.
+Escribe la fecha de captura en {0} archivos JPG. Antes se guarda una copia de seguridad de cada archivo; la fecha del archivo no cambia.
+Captura
+Captura (P)
+Captura guardada
+Captura guardada (Imágenes/Snap Chronik)
+Captura guardada: {0}
+No se puede hacer la captura
+Desde
+Desde la última exportación ({0})
+Tienda
+Mira la misma semana de todos los años lado a lado.

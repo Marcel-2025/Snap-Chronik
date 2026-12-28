@@ -1,0 +1,160 @@
+Za darmo
+Za darmo i Premium
+Pełny widok
+grup duplikatów
+Większe przyciski na tablety
+Największe najpierw
+Udostępnianie na telefon zatrzymane
+Galeria telefonu
+Ustaw miejsce zamieszkania
+Jasny
+Jesień
+Dziś
+Dziś nie ma wspomnień z poprzednich lat.
+Brak snapów
+Wszystko w porządku.
+Pomoc
+Ja
+Pokaż w kanale
+Link zawiera klucz – bez niego inne urządzenia w sieci nic nie widzą. Działa, dopóki go nie zatrzymasz lub nie zamkniesz Snap Chronik.
+Pokaż w folderze
+W tej bibliotece nie ma zdjęć z lokalizacją.
+W tej bibliotece nie ma danych Snapchat.
+W tej bibliotece nie ma jeszcze eksportu.
+Info
+Instagram
+Instagram, Facebook i Snapchat: kto nie obserwuje Cię nawzajem, kto przestał obserwować, wszystkie czaty i dane, CSV
+Instagram, Facebook i Snapchat – wszystko, co jest w Twoim eksporcie.
+Rok
+Lata, dni tygodnia, pora dnia, źródła dat
+Podsumowanie roku
+Podsumowanie roku „Wrapped”
+Dowolny folder
+Rocznie
+Rozmiar kafelków
+Wypełniaj kafelki
+Kawa
+Kalendarz
+Kalendarz z mapą cieplną
+Mapa
+Zakup nie został ukończony (kod {0}).
+Kup
+Brak daty
+Usuń z ulubionych
+Brak zapisanej lokalizacji
+Brak
+Brak czatów w eksporcie.
+Nie znaleziono duplikatów.
+Brak zdjęć tego dnia.
+Brak zdjęć z lokalizacją.
+Brak filmów w tym wyborze.
+Nie znaleziono adresu Wi-Fi/LAN.
+Brak nazwanych folderów – albumy powstają z nazw folderów, np. „Wakacje nad jeziorem Garda (lipiec 2019)”.
+Kwiat wiśni
+Kodak Gold
+Komentarze
+Centrum kont → Twoje informacje i uprawnienia → Pobierz swoje informacje (HTML lub JSON, „Cały okres”).
+Konto
+Konto utworzone
+Zakupy są dostępne w wersji Snap Chronik ze Sklepu Microsoft. Ta wersja instalacyjna/przenośna zawiera wszystkie darmowe funkcje.
+Przywrócono zakupy
+Przywróć zakupy
+ziarno i ramki
+Niedawno przestałeś obserwować
+Głośność
+Spacja
+Spacja: pokaz slajdów
+Nie rozpoznano linku – wpisz link z „Na telefon” wyświetlony na komputerze.
+Listy
+Zaczynamy
+Usuń
+Więcej
+Wiele bibliotek
+Moja lokalizacja
+Moje albumy
+Otwórz Sklep Microsoft
+Losowo
+Zeskanuj aparatem telefonu (ta sama sieć Wi-Fi co ten komputer). Windows może raz zapytać o dostęp do sieci – wybierz „Zezwól”.
+Północ
+Północ, Ocean, Zorza, Neon, Kwiat wiśni … i własny kolor akcentu
+Północ, Ocean, Zorza, Pastel, Mono, Kawa … i własny kolor akcentu
+Miesiąc
+Miesiące (mapa cieplna)
+Miesięcznie
+Mono
+NOWE
+Wiadomości
+Nazwa
+Nazwa (A–Z)
+Nazwa nowego albumu
+Szukaj nazwy …
+Nazwa, np. Wakacje 2024
+Natura
+Neon
+Wczytaj ponownie
+Nowi obserwujący
+Nowi obserwujący na rok
+Nowi znajomi
+Nowi znajomi na rok
+Nowe lub usunięte zdjęcia i filmy pojawiają się same – bez ponownego wczytywania.
+Od razu pokazuj nowe, zmienione i usunięte pliki – bez ponownego wczytywania
+Nowy album
+Najnowsze najpierw
+Już nie znajomi
+Nic nie znaleziono.
+Brak ulubionych
+Tylko ulubione
+Tylko filmy
+Usuwany jest tylko album – Twoje zdjęcia i filmy zostają.
+Oczekujące prośby
+Bez zgody nie można odczytać galerii.
+Mapa online
+Folder
+Automatycznie aktualizuj foldery
+Dodaj folder
+Zmień folder
+Przeszukiwanie folderów
+Wybierz folder
+Folder „Data się nie zgadza”
+Folder: 
+Nazwa folderu (szacowana)
+Szukaj miejsca …
+miejsc
+Ocean
+Komputer nieosiągalny. Ta sama sieć Wi-Fi? Czy „Na telefon” jest uruchomione na komputerze?
+Komputer, tablet lub drugi ekran jako cyfrowa ramka na zdjęcia z zegarem
+Nie pasuje do folderu
+Pastel
+Pauza
+Osoby
+kliknij pinezkę, aby zobaczyć szczegóły
+dotknij pinezki
+Odtwórz/pauza (spacja, K)
+Polaroid
+Ceny pochodzą z Google Play. Subskrypcje odnawiają się automatycznie i można je w każdej chwili anulować w Google Play.
+Odblokuj Premium
+Rocznie
+Sprawdź
+Napraw
+Naprawa działa dla bibliotek folderów (z prawem zapisu).
+Naprawa, kopiowanie z sortowaniem i duplikaty są dostępne w aplikacji na komputer.
+Retro + Neon + Natura, 9 motywów
+Zaokrąglone
+Wspomnienia
+Motyw sezonowy
+Motywy sezonowe
+Piasek
+Przesuwanie
+Zamknij
+Zapisuje datę wykonania w {0} plikach JPG. Same zdjęcia się nie zmieniają.
+Zapisuje datę wykonania w {0} plikach JPG. Najpierw tworzona jest kopia zapasowa każdego pliku, data pliku się nie zmienia.
+Zrzut ekranu
+Zrzut ekranu (P)
+Zapisano zrzut ekranu
+Zapisano zrzut ekranu (Obrazy/Snap Chronik)
+Zapisano zrzut ekranu: {0}
+Zrzut ekranu niemożliwy
+Od
+Od ostatniego eksportu ({0})
+Sklep
+Zobacz ten sam tydzień z każdego roku obok siebie.

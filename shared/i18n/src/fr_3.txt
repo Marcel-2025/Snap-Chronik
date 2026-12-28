@@ -1,0 +1,159 @@
+Snap Chronik fonctionne entièrement hors ligne. Tes photos ne quittent jamais ton appareil (sauf si tu les charges toi-même depuis ton PC sur ton propre Wi-Fi) : pas de compte, pas de publicité, pas de suivi. Noms de lieux : GeoNames (CC BY 4.0).
+Snap Chronik fonctionne entièrement hors ligne. Tes photos ne quittent jamais ton ordinateur. Noms de lieux : GeoNames (CC BY 4.0). Carte en ligne (facultative) : © contributeurs OpenStreetMap.
+Snap Chronik ne supprime rien : ouvre une photo et fais le tri dans ton application galerie.
+Snap Chronik mémorise les listes de chaque export (uniquement sur ton appareil). Télécharge un nouvel export dans quelques semaines : tu verras ici qui est nouveau et qui s’est désabonné.
+Snap Chronik mémorise les listes de chaque export (uniquement sur ton PC). Télécharge un nouvel export dans quelques semaines : tu verras ici qui est nouveau et qui s’est désabonné.
+Snap Feed
+Lire Snapchat / Google Photos / galerie
+Importer Snapchat / Google Photos / dossiers
+Snapchat, Dropbox, Google Photos … côte à côte, change d’un clic
+Données Snapchat
+Export Snapchat, export Google Photos ou dossier de l’appareil photo
+Choisis un export Snapchat, un export Google Photos, Dropbox ou le dossier de l’appareil photo
+snaps en un jour
+Comment obtenir tes données :
+Données sociales
+Jaune soleil
+Coucher de soleil
+Copier en classant
+Tri
+Pack économique
+Langue
+Par défaut
+Position non disponible
+Lieux
+Statistiques
+Afficher les stickers
+Afficher ou masquer les stickers
+Arrêter
+Étirer
+Ctrl+clic / Maj+clic
+Couper le son
+Recherche de doublons …
+Rechercher
+Rechercher …
+Rechercher : 2020, janvier 2020, 31.01.2020, vidéo, dossier …
+Super 8
+Tablette ou téléphone comme cadre photo numérique avec horloge, idéal en paysage
+Mise en page tablette et portrait, mode tactile
+Mise en page tablette et paysage
+jour
+jours
+jours avec photos
+jours avec photos ce mois-ci
+Heure de la journée
+Raccourcis clavier
+Partager
+Vitesse
+Vitesse 
+Vitesse (< >)
+Vitesse de 3, 5 ou 8 secondes, transitions glisser, fondu, zoom
+Touche pour quitter
+Son activé
+Son activé/désactivé
+Son coupé
+Activer le son
+Mois phare
+Mode tactile
+Afficher l’horloge
+Renommer
+Vaporwave
+Connecter
+Commandes vidéo
+Métadonnées vidéo
+Vidéo : Espace/K lecture · J/L ±10 s · Maj+←/→ ±5 s · ↑↓ volume · < > vitesse · A format · P capture · double-clic plein écran · clic droit menu
+Vidéos
+Plein écran
+Plein écran (double-clic)
+Depuis le PC (Wi-Fi)
+Charger depuis le PC
+Il y a {0} an
+Il y a {0} ans
+Albums existants
+Aperçu
+Aperçu terminé
+Miniatures
+Forêt
+Forêt · Automne · Lac alpin
+Ce que Snapchat déduit de toi
+Quelle année !
+Change avec la saison
+Suivant
+Qui ne te suit pas en retour, qui s’est désabonné, tous les messages et chaque page de données, avec recherche et export CSV.
+Qui s’est désabonné de toi ?
+Centres d’intérêt publicitaires
+Annonceurs
+Outils
+Revivre
+Bienvenue dans Snap Chronik
+Windows n’a pas fourni de position. Choisis ton lieu une fois : il est enregistré uniquement sur ce PC.
+Hiver
+Lecture …
+Semaines
+Jour de la semaine
+Carte de chaleur, jours de la semaine, heure de la journée, sources des dates
+Décompresse le ZIP et ouvre le dossier avec « Ajouter un dossier ». Les photos et vidéos vont dans la chronologie, tout le reste apparaît ici.
+Paiement en attente : débloqué une fois finalisé.
+Choisis le dossier de destination …
+Zoom
+Ajouter aux favoris
+Souvenir au hasard
+Mois au hasard
+Vers l’album
+Ajouter à l’album
+Retour
+Réinitialiser
+mis à jour
+d’après tes noms de dossiers
+Deutsch
+paiement unique
+English
+supprimés
+Español
+Français
+dans la vue
+inclus dans Premium
+dans Snap Chronik
+Italiano
+résiliable à tout moment
+copiés
+vide
+avec lieu
+avec sticker
+nouveau
+Nederlands
+Polski
+par jour actif
+Português
+réparables (JPG)
+réparés
+déjà présents
+de plus (le CSV contient tout)
+{0} éléments
+{0} élément
+{0} éléments
+{0} souvenirs
+{0} jours
+{0} retirés des favoris
+{0} retirés de « {1} »
+{0} sélectionnés
+{0} modifiés
+{0} ajoutés aux favoris
+{0} ajoutés à « {1} »
+{0} copies en trop. Snap Chronik ne supprime rien : avec « Afficher dans le dossier », tu peux faire le tri toi-même.
+« 10 s en arrière
+» 10 s en avant
+Plus anciens d’abord
+Ouvre une photo et touche le cœur (ou appuie sur F). Tes photos préférées sont réunies ici.
+Ouvre une photo et touche le cœur. Tes photos préférées sont réunies ici.
+Ouvre d’abord une bibliothèque.
+Ouvrir
+Fondu
+Vue d’ensemble
+Transition
+économise plus de 50 %
+↕ balayer
+↺ Depuis le début
+−{0} supprimés
+▶ Lire
+❚❚ Pause

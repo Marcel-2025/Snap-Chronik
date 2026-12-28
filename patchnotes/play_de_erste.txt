@@ -1,0 +1,8 @@
+Memo Chronik 1.1.0 – erste Version
+• Snapchat-Memories, Galerie und Foto-Ordner als Zeitleiste
+• Feed, Kalender, Chronik, Rückblick, Offline-Karte, Alben, Suche
+• Datum-Prüfer findet falsch einsortierte Fotos
+• Für Handy und Tablet, Hoch- und Querformat
+• 25 Skins mit 30-Sekunden-Vorschau
+• Premium: Jahresrückblick, Damals & heute, Bilderrahmen, Datum reparieren, Duplikate und mehr
+• Komplett offline, ohne Konto

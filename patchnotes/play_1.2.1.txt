@@ -1,0 +1,22 @@
+<de-DE>
+Snap Chronik 1.2
+• Instagram & Facebook: Exporte (HTML/JSON) mit Datum und Ort
+• Social-Daten: Follower, wer folgt dir nicht zurück, wer hat entfolgt, Chats, alle Daten mit CSV (Premium)
+• Fotos immer ganz, Leiste mit Jahren und Monaten
+• Vorschaubilder bleiben gespeichert
+• Karte: Pins mit Übersicht, Mein Standort
+• Video: Ton an/aus und Lautstärke
+• Vom PC laden per WLAN
+• Nichts mehr von der Android-Leiste verdeckt
+</de-DE>
+<en-US>
+Snap Chronik 1.2
+• Instagram & Facebook: exports (HTML/JSON) with date and place
+• Social data: followers, who doesn't follow back, who unfollowed, chats, all data with CSV (Premium)
+• Photos always whole, bar with years and months
+• Thumbnails stay saved
+• Map: pins with overview, My location
+• Video: mute and volume
+• Load from PC over Wi-Fi
+• Nothing hidden behind the Android bar anymore
+</en-US>

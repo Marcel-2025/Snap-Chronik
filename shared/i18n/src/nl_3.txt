@@ -1,0 +1,159 @@
+Snap Chronik werkt volledig offline. Je foto’s verlaten nooit je apparaat (tenzij je ze zelf via je eigen wifi van je pc laadt): geen account, geen reclame, geen tracking. Plaatsnamen: GeoNames (CC BY 4.0).
+Snap Chronik werkt volledig offline. Je foto’s verlaten nooit je computer. Plaatsnamen: GeoNames (CC BY 4.0). Online kaart (optioneel): © OpenStreetMap-bijdragers.
+Snap Chronik verwijdert niets: open een foto en ruim hem op in je galerij-app.
+Snap Chronik onthoudt de lijsten van elke export (alleen op je apparaat). Download over een paar weken een nieuwe export, dan zie je hier wie er nieuw is en wie je heeft ontvolgd.
+Snap Chronik onthoudt de lijsten van elke export (alleen op je pc). Download over een paar weken een nieuwe export, dan zie je hier wie er nieuw is en wie je heeft ontvolgd.
+Snap-feed
+Snapchat / Google Foto’s / galerij inlezen
+Snapchat / Google Foto’s / mappen importeren
+Snapchat, Dropbox, Google Foto’s … naast elkaar, wissel met één klik
+Snapchat-gegevens
+Snapchat-export, Google Foto’s-export of cameramap
+Kies een Snapchat-export, Google Foto’s-export, Dropbox of cameramap
+snaps op één dag
+Zo krijg je je gegevens:
+Sociale gegevens
+Zonnegeel
+Zonsondergang
+Gesorteerd kopiëren
+Sortering
+Voordeelpakket
+Taal
+Standaard
+Locatie niet beschikbaar
+Locaties
+Statistieken
+Stickers tonen
+Stickers tonen of verbergen
+Stoppen
+Uitrekken
+Ctrl+klik / Shift+klik
+Dempen
+Duplicaten zoeken …
+Zoeken
+Zoeken …
+Zoeken: 2020, januari 2020, 31.01.2020, video, map …
+Super 8
+Tablet of telefoon als digitale fotolijst met klok, ideaal in liggende stand
+Tablet- en staande lay-out, aanraakmodus
+Tablet- en liggende lay-out
+dag
+dagen
+dagen met foto’s
+dagen met foto’s deze maand
+Tijdstip
+Sneltoetsen
+Delen
+Snelheid
+Snelheid 
+Snelheid (< >)
+Snelheid 3, 5 of 8 seconden, overgangen schuiven, vervagen, zoom
+Tik om af te sluiten
+Geluid aan
+Geluid aan/uit
+Geluid uit
+Geluid aanzetten
+Topmaand
+Aanraakmodus
+Klok tonen
+Hernoemen
+Vaporwave
+Verbinden
+Videobediening
+Videometadata
+Video: spatie/K afspelen · J/L ±10 s · Shift+←/→ ±5 s · ↑↓ volume · < > snelheid · A beeldformaat · P schermafbeelding · dubbelklik volledig scherm · rechtsklik menu
+Video’s
+Volledig scherm
+Volledig scherm (dubbelklik)
+Van pc (wifi)
+Van pc laden
+{0} jaar geleden
+{0} jaar geleden
+Bestaande albums
+Voorbeeld
+Voorbeeld beëindigd
+Miniaturen
+Bos
+Bos · Herfst · Bergmeer
+Wat Snapchat over je afleidt
+Wat een jaar!
+Wisselt met het seizoen
+Volgende
+Wie volgt je niet terug, wie heeft je ontvolgd, alle berichten en elke gegevenspagina, met zoeken en CSV-export.
+Wie heeft je ontvolgd?
+Advertentie-interesses
+Adverteerders
+Hulpmiddelen
+Opnieuw beleven
+Welkom bij Snap Chronik
+Windows heeft geen locatie doorgegeven. Kies één keer je woonplaats: die wordt alleen op deze pc opgeslagen.
+Winter
+Inlezen …
+Weken
+Weekdag
+Heatmap, weekdagen, tijdstip, datumbronnen
+Pak de ZIP uit en open de map met ‘Map toevoegen’. Foto’s en video’s komen in de tijdlijn, al het andere verschijnt hier.
+Betaling in behandeling: wordt na afronding ontgrendeld.
+Kies de doelmap …
+Zoom
+Aan favorieten toevoegen
+Willekeurige herinnering
+Willekeurige maanden
+Naar album
+Aan album toevoegen
+Terug
+Herstellen
+bijgewerkt
+uit je mapnamen
+Deutsch
+eenmalig betalen
+English
+verwijderd
+Español
+Français
+in beeld
+inbegrepen in Premium
+in Snap Chronik
+Italiano
+altijd opzegbaar
+gekopieerd
+leeg
+met locatie
+met sticker
+nieuw
+Nederlands
+Polski
+per actieve dag
+Português
+repareerbaar (JPG)
+gerepareerd
+al aanwezig
+meer (CSV bevat alles)
+{0} items
+{0} item
+{0} items
+{0} herinneringen
+{0} dagen
+{0} uit favorieten verwijderd
+{0} uit ‘{1}’ verwijderd
+{0} geselecteerd
+{0} gewijzigd
+{0} aan favorieten toegevoegd
+{0} aan ‘{1}’ toegevoegd
+{0} overtollige kopieën. Snap Chronik verwijdert niets: via ‘In map tonen’ kun je zelf opruimen.
+« 10 s terug
+» 10 s vooruit
+Oudste eerst
+Open een foto en tik op het hartje (of druk op F). Hier verzamelen zich je favoriete foto’s.
+Open een foto en tik op het hartje. Hier verzamelen zich je favoriete foto’s.
+Open eerst een bibliotheek.
+Openen
+Vervagen
+Overzicht
+Overgang
+bespaar meer dan 50 %
+↕ vegen
+↺ Vanaf het begin
+−{0} verwijderd
+▶ Afspelen
+❚❚ Pauze

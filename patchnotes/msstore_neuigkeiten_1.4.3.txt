@@ -1,0 +1,72 @@
+[de-DE]
+Neu in 1.4.3:
+• Privater Bereich: Bilder und Videos dorthin verschieben, danach liegen sie verschlüsselt nur noch in Snap Chronik, nicht mehr im Ordner oder Explorer
+• Optional mit PIN, sperrt beim Schließen und Minimieren
+• Zurück auf den PC oder endgültig löschen
+• Videos: Touch Menü zum Spulen mit 10 s zurück, Pause und 10 s vor
+• Wischen auf dem Video spult
+• Mehrfachauswahl im privaten Bereich
+
+[en-US]
+New in 1.4.3:
+• Private area: move photos and videos there and they are stored encrypted only in Snap Chronik, no longer in the folder or Explorer
+• Optional PIN, locks when closed or minimized
+• Back to the PC or delete permanently
+• Videos: touch menu to skip with 10 s back, pause and 10 s forward
+• Swiping on a video skips
+• Multi select in the private area
+
+[es-ES]
+Novedades de 1.4.3:
+• Área privada: mueve fotos y vídeos allí y quedan cifrados solo en Snap Chronik, ya no en la carpeta ni en el Explorador
+• PIN opcional, se bloquea al cerrar o minimizar
+• Devolver al PC o eliminar definitivamente
+• Vídeos: menú táctil con 10 s atrás, pausa y 10 s adelante
+• Deslizar sobre el vídeo avanza
+• Selección múltiple en el área privada
+
+[fr-FR]
+Nouveautés 1.4.3 :
+• Espace privé : déplace photos et vidéos, elles sont chiffrées uniquement dans Snap Chronik, plus dans le dossier ni l'Explorateur
+• PIN facultatif, verrouillage à la fermeture ou réduction
+• Remettre sur le PC ou supprimer définitivement
+• Vidéos : menu tactile avec 10 s en arrière, pause et 10 s en avant
+• Glisser sur la vidéo avance
+• Sélection multiple dans l'espace privé
+
+[it-IT]
+Novità 1.4.3:
+• Area privata: sposta foto e video, restano cifrati solo in Snap Chronik, non più nella cartella o in Esplora file
+• PIN facoltativo, si blocca alla chiusura o riduzione
+• Riporta sul PC o elimina definitivamente
+• Video: menu touch con 10 s indietro, pausa e 10 s avanti
+• Scorrere sul video avanza
+• Selezione multipla nell'area privata
+
+[nl-NL]
+Nieuw in 1.4.3:
+• Privé gedeelte: verplaats foto's en video's, ze staan dan versleuteld alleen in Snap Chronik, niet meer in de map of Verkenner
+• Optionele pincode, vergrendelt bij sluiten of minimaliseren
+• Terug naar de pc of definitief verwijderen
+• Video's: aanraakmenu met 10 s terug, pauze en 10 s vooruit
+• Vegen over de video spoelt
+• Meerdere tegelijk kiezen in het privé gedeelte
+
+[pl-PL]
+Nowość w 1.4.3:
+• Strefa prywatna: przenieś zdjęcia i filmy, będą zaszyfrowane tylko w Snap Chronik, już nie w folderze ani Eksploratorze
+• Opcjonalny PIN, blokada po zamknięciu lub zminimalizowaniu
+• Przywróć na komputer lub usuń na stałe
+• Filmy: menu dotykowe z 10 s do tyłu, pauzą i 10 s do przodu
+• Przesunięcie po filmie przewija
+• Wybór wielu plików w strefie prywatnej
+
+[pt-PT]
+Novidades 1.4.3:
+• Área privada: move fotos e vídeos e ficam cifrados só no Snap Chronik, já não na pasta nem no Explorador
+• PIN opcional, bloqueia ao fechar ou minimizar
+• Devolver ao PC ou eliminar definitivamente
+• Vídeos: menu tátil com 10 s atrás, pausa e 10 s à frente
+• Deslizar no vídeo avança
+• Seleção múltipla na área privada
+

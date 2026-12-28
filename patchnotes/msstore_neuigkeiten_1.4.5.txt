@@ -1,0 +1,55 @@
+[de-DE]
+Neu in 1.4.5:
+• Privater Bereich jetzt leicht zu finden: eigener Eintrag „Privat“ in der Seitenleiste, dazu der Chip „🔒 Privat“ in Fotos
+• Einmaliger Hinweis zeigt, wo er ist und wie er funktioniert, auch in der Einführung
+• Wie in 1.4.4: Bilder bleiben in ihrem Ordner auf dem PC, Snap Chronik blendet sie nur aus
+• Mehr Apps von Flondy Dev. mit allen PC Apps im Microsoft Store
+
+[en-US]
+New in 1.4.5:
+• Private area now easy to find: its own “Private” entry in the sidebar, plus the “🔒 Private” chip in Photos
+• A one time hint shows where it is and how it works, also in the introduction
+• As in 1.4.4: pictures stay in their folder on your PC, Snap Chronik only hides them
+• More apps by Flondy Dev. with all PC apps in the Microsoft Store
+
+[es-ES]
+Novedades de 1.4.5:
+• El área privada ahora es fácil de encontrar: entrada propia «Privado» en la barra lateral, además del chip «🔒 Privado» en Fotos
+• Un aviso único muestra dónde está y cómo funciona, también en la introducción
+• Como en 1.4.4: las imágenes siguen en su carpeta del PC, Snap Chronik solo las oculta
+• Más apps de Flondy Dev. con todas las apps de PC en Microsoft Store
+
+[fr-FR]
+Nouveautés 1.4.5 :
+• L'espace privé est facile à trouver : entrée « Privé » dans la barre latérale, plus le chip « 🔒 Privé » dans Photos
+• Un conseil unique montre où il est et comment il marche, aussi dans l'introduction
+• Comme en 1.4.4 : les images restent dans leur dossier sur le PC, Snap Chronik les masque seulement
+• Plus d'apps de Flondy Dev. avec toutes les apps PC du Microsoft Store
+
+[it-IT]
+Novità 1.4.5:
+• L'area privata ora è facile da trovare: voce «Privato» nella barra laterale, più il chip «🔒 Privato» in Foto
+• Un avviso unico mostra dove si trova e come funziona, anche nell'introduzione
+• Come in 1.4.4: le immagini restano nella loro cartella sul PC, Snap Chronik le nasconde soltanto
+• Altre app di Flondy Dev. con tutte le app per PC nel Microsoft Store
+
+[nl-NL]
+Nieuw in 1.4.5:
+• Het privé gedeelte is nu makkelijk te vinden: eigen item „Privé” in de zijbalk, plus de chip „🔒 Privé” in Foto's
+• Een eenmalige tip toont waar het is en hoe het werkt, ook in de introductie
+• Zoals in 1.4.4: afbeeldingen blijven in hun map op de pc, Snap Chronik verbergt ze alleen
+• Meer apps van Flondy Dev. met alle pc apps in de Microsoft Store
+
+[pl-PL]
+Nowość w 1.4.5:
+• Strefę prywatną łatwo znaleźć: osobny punkt „Prywatne” na pasku bocznym oraz przycisk „🔒 Prywatne” w Zdjęciach
+• Jednorazowa wskazówka pokazuje, gdzie jest i jak działa, także we wprowadzeniu
+• Jak w 1.4.4: obrazy zostają w swoim folderze na PC, Snap Chronik tylko je ukrywa
+• Więcej aplikacji Flondy Dev. ze wszystkimi aplikacjami na PC w Microsoft Store
+
+[pt-PT]
+Novidades 1.4.5:
+• A área privada agora é fácil de encontrar: entrada própria «Privado» na barra lateral, mais o chip «🔒 Privado» em Fotos
+• Um aviso único mostra onde está e como funciona, também na introdução
+• Como na 1.4.4: as imagens ficam na sua pasta no PC, o Snap Chronik só as oculta
+• Mais apps da Flondy Dev. com todas as apps para PC na Microsoft Store

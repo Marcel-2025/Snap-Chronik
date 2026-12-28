@@ -1,0 +1,14 @@
+<de-DE>
+Snap Chronik 1.2.2
+• Ganze Bilder: Jedes Foto erscheint in seinem echten Format – hoch, quer oder Panorama – ohne Ausschnitt, in Zeilen wie bei Google Fotos
+• Neue Abteilung „Favoriten“: alle markierten Lieblingsbilder nach Monaten, mit Diashow und Bilderrahmen
+• Gedrehte Handyfotos werden richtig herum angezeigt
+• Vorschaubilder werden einmal neu erzeugt
+</de-DE>
+<en-US>
+Snap Chronik 1.2.2
+• Whole pictures: every photo appears in its real shape – portrait, landscape or panorama – never cropped, in rows like Google Photos
+• New "Favorites" section: all your hearted photos by month, with slideshow and photo frame
+• Rotated phone photos now show the right way up
+• Thumbnails are rebuilt once
+</en-US>

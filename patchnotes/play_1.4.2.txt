@@ -1,0 +1,72 @@
+<de-DE>
+Neu in 1.4.2:
+• Screenshot direkt aus der App, gespeichert in Bilder/Flondy/Snap Chronik
+• Meine Screenshots: ansehen, teilen, löschen
+• Neue Ansicht zum Teilen: Bilder wählen, deine Screenshots sind schon vorgewählt
+• Karte zum Teilen für Feed 4:5 und Story 9:16 mit QR Code
+• Drei Nachrichtenvorlagen, Link zu Google Play, Microsoft Store oder Flondy Store
+• Teilen über WhatsApp, Telegram, Instagram Story, TikTok oder Mail
+</de-DE>
+<en-US>
+New in 1.4.2:
+• Take a screenshot right in the app, saved in Pictures/Flondy/Snap Chronik
+• My screenshots: view, share, delete
+• New share view: pick images, your screenshots are preselected
+• Share card for feed 4:5 and story 9:16 with QR code
+• Three message templates, link to Google Play, Microsoft Store or Flondy Store
+• Share via WhatsApp, Telegram, Instagram Story, TikTok or email
+</en-US>
+<es-ES>
+Novedades de 1.4.2:
+• Captura de pantalla desde la app, guardada en Imágenes/Flondy/Snap Chronik
+• Mis capturas: ver, compartir, borrar
+• Nueva vista para compartir: elige imágenes, tus capturas ya vienen marcadas
+• Tarjeta para feed 4:5 y story 9:16 con código QR
+• Tres plantillas de mensaje, enlace a Google Play, Microsoft Store o Flondy Store
+• Comparte por WhatsApp, Telegram, Instagram Story, TikTok o correo
+</es-ES>
+<fr-FR>
+Nouveautés 1.4.2 :
+• Capture d'écran depuis l'app, enregistrée dans Images/Flondy/Snap Chronik
+• Mes captures : voir, partager, supprimer
+• Nouvelle vue de partage : choisis des images, tes captures sont déjà cochées
+• Carte de partage pour feed 4:5 et story 9:16 avec code QR
+• Trois modèles de message, lien vers Google Play, Microsoft Store ou Flondy Store
+• Partage via WhatsApp, Telegram, Instagram Story, TikTok ou courriel
+</fr-FR>
+<it-IT>
+Novità 1.4.2:
+• Screenshot direttamente dall'app, salvato in Immagini/Flondy/Snap Chronik
+• I miei screenshot: vedere, condividere, eliminare
+• Nuova vista di condivisione: scegli le immagini, i tuoi screenshot sono già selezionati
+• Scheda per feed 4:5 e storia 9:16 con codice QR
+• Tre modelli di messaggio, link a Google Play, Microsoft Store o Flondy Store
+• Condividi con WhatsApp, Telegram, Instagram Story, TikTok o email
+</it-IT>
+<nl-NL>
+Nieuw in 1.4.2:
+• Screenshot direct in de app, opgeslagen in Afbeeldingen/Flondy/Snap Chronik
+• Mijn screenshots: bekijken, delen, verwijderen
+• Nieuwe deelweergave: kies afbeeldingen, je screenshots zijn al gekozen
+• Deelkaart voor feed 4:5 en story 9:16 met QR code
+• Drie berichtsjablonen, link naar Google Play, Microsoft Store of Flondy Store
+• Delen via WhatsApp, Telegram, Instagram Story, TikTok of mail
+</nl-NL>
+<pl-PL>
+Nowość w 1.4.2:
+• Zrzut ekranu prosto z aplikacji, zapisany w Obrazy/Flondy/Snap Chronik
+• Moje zrzuty: podgląd, udostępnianie, usuwanie
+• Nowy widok udostępniania: wybierz obrazy, Twoje zrzuty są już zaznaczone
+• Karta do feedu 4:5 i relacji 9:16 z kodem QR
+• Trzy szablony wiadomości, link do Google Play, Microsoft Store lub Flondy Store
+• Udostępniaj przez WhatsApp, Telegram, Instagram Story, TikTok lub pocztę
+</pl-PL>
+<pt-PT>
+Novidades 1.4.2:
+• Captura de ecrã na própria app, guardada em Imagens/Flondy/Snap Chronik
+• As minhas capturas: ver, partilhar, apagar
+• Nova vista de partilha: escolhe imagens, as tuas capturas já vêm marcadas
+• Cartão para feed 4:5 e story 9:16 com código QR
+• Três modelos de mensagem, link para Google Play, Microsoft Store ou Flondy Store
+• Partilha por WhatsApp, Telegram, Instagram Story, TikTok ou email
+</pt-PT>

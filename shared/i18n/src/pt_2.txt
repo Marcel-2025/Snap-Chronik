@@ -1,0 +1,160 @@
+Grátis
+Grátis e Premium
+Vista completa
+grupos de duplicados
+Botões maiores para tablets
+Maiores primeiro
+Partilha com o telemóvel parada
+Galeria do telemóvel
+Definir local de residência
+Claro
+Outono
+Hoje
+Hoje não há recordações de anos anteriores.
+Aqui não há snaps
+Aqui está tudo em ordem.
+Ajuda
+Eu
+Mostrar no feed
+A ligação contém uma chave: sem ela, outros dispositivos na rede não veem nada. Fica ativa até a parares ou fechares o Snap Chronik.
+Mostrar na pasta
+Nesta biblioteca não há fotos com localização.
+Nesta biblioteca não há dados do Snapchat.
+Ainda não há nenhuma exportação nesta biblioteca.
+Info
+Instagram
+Instagram, Facebook e Snapchat: quem não te segue de volta, quem deixou de seguir, todas as conversas e dados, CSV
+Instagram, Facebook e Snapchat: tudo o que está na tua exportação.
+Ano
+Anos, dias da semana, hora do dia, origens das datas
+Resumo do ano
+Resumo do ano «Wrapped»
+Qualquer pasta
+Anual
+Tamanho das miniaturas
+Preencher miniaturas
+Café
+Calendário
+Calendário com mapa de calor
+Mapa
+Compra não concluída (código {0}).
+Comprar
+Sem data
+Remover dos favoritos
+Nenhuma localização guardada
+Nenhum
+Não há conversas na exportação.
+Não foram encontrados duplicados.
+Não há fotos neste dia.
+Não há fotos com localização.
+Não há vídeos nesta seleção.
+Não foi encontrado nenhum endereço Wi-Fi/LAN.
+Não há pastas com nome: os álbuns são criados a partir de nomes de pastas como «Férias no Lago de Garda (julho de 2019)».
+Flor de cerejeira
+Kodak Gold
+Comentários
+Centro de Contas → As tuas informações e permissões → Transferir as tuas informações (HTML ou JSON, «Desde sempre»).
+Conta
+Conta criada
+As compras estão disponíveis na versão do Snap Chronik da Microsoft Store. Esta versão de instalação/portátil inclui todas as funções gratuitas.
+Compras restauradas
+Restaurar compras
+grão e molduras
+Deixaste de seguir recentemente
+Volume
+Espaço
+Espaço: apresentação
+Ligação não reconhecida: introduz a ligação de «Para o telemóvel» apresentada no PC.
+Listas
+Vamos lá
+Eliminar
+Mais
+Várias bibliotecas
+A minha localização
+Os meus álbuns
+Abrir Microsoft Store
+Misturar
+Digitaliza com a câmara do telemóvel (mesma rede Wi-Fi que este PC). O Windows pode pedir uma vez acesso à rede: escolhe «Permitir».
+Meia-noite
+Meia-noite, Oceano, Aurora, Néon, Flor de cerejeira … e a tua própria cor de destaque
+Meia-noite, Oceano, Aurora, Pastel, Mono, Café … e a tua própria cor de destaque
+Mês
+Meses (mapa de calor)
+Mensal
+Mono
+NOVO
+Mensagens
+Nome
+Nome (A–Z)
+Nome do novo álbum
+Procurar nome …
+Nome, p. ex. Férias 2024
+Natureza
+Néon
+Ler novamente
+Novos seguidores
+Novos seguidores por ano
+Novos amigos
+Novos amigos por ano
+Imagens e vídeos novos ou eliminados aparecem sozinhos, sem ler novamente.
+Mostrar logo ficheiros novos, alterados e eliminados, sem ler novamente
+Novo álbum
+Mais recentes primeiro
+Já não são amigos
+Nada encontrado.
+Ainda não há favoritos
+Só favoritos
+Só vídeos
+Só o álbum é eliminado: as tuas fotos e vídeos ficam guardados.
+Pedidos pendentes
+Sem permissão não é possível ler a galeria.
+Mapa online
+Pasta
+Manter as pastas atualizadas automaticamente
+Adicionar pasta
+Mudar de pasta
+A procurar nas pastas
+Escolher pasta
+Pasta «A data não corresponde»
+Pasta: 
+Nome da pasta (estimada)
+Procurar local …
+locais
+Oceano
+PC inacessível. Mesma rede Wi-Fi? «Para o telemóvel» iniciado no PC?
+PC, tablet ou segundo ecrã como moldura digital com relógio
+Não corresponde à pasta
+Pastel
+Pausa
+Pessoas
+clica num pino para ver detalhes
+toca num pino
+Reproduzir/pausa (espaço, K)
+Polaroid
+Os preços vêm do Google Play. As subscrições renovam-se automaticamente e podem ser canceladas a qualquer momento no Google Play.
+Desbloquear Premium
+Por ano
+Verificar
+Reparar
+A reparação funciona em bibliotecas de pastas (com permissão de escrita).
+Reparar, copiar ordenado e duplicados estão disponíveis na app de computador.
+Retro + Néon + Natureza, 9 designs
+Arredondados
+Recordações
+Design sazonal
+Designs sazonais
+Areia
+Deslizar
+Fechar
+Escreve a data de captura em {0} ficheiros JPG. As imagens em si não mudam.
+Escreve a data de captura em {0} ficheiros JPG. Antes é criada uma cópia de segurança de cada ficheiro; a data do ficheiro mantém-se.
+Captura de ecrã
+Captura de ecrã (P)
+Captura de ecrã guardada
+Captura de ecrã guardada (Imagens/Snap Chronik)
+Captura de ecrã guardada: {0}
+Captura de ecrã impossível
+Desde
+Desde a última exportação ({0})
+Loja
+Vê a mesma semana de todos os anos lado a lado.

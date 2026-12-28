@@ -1,0 +1,16 @@
+<de-DE>
+Neu in 1.3.0:
+• Snap-Feed: Fotos & Videos im Vollbild, hoch/runter wischen wie bei TikTok
+• Video-Gesten: Doppeltipp links/rechts ±10 s, Mitte Bildformat, halten = 2×, wischen = Lautstärke/Helligkeit, Tempo, Screenshot
+• Mehrfachauswahl: Bild gedrückt halten, „Alle“
+• Eigene Alben, Sortieren, Filter nach Quelle
+• Ordner bleiben automatisch aktuell – neue Bilder sofort da, mit „NEU“
+</de-DE>
+<en-US>
+New in 1.3.0:
+• Snap feed: photos & videos full screen, swipe up/down like TikTok
+• Video gestures: double-tap left/right ±10 s, middle = aspect, hold = 2×, swipe = volume/brightness, speed, screenshot
+• Multi-select: press and hold a photo, “All”
+• Your own albums, sorting, filter by source
+• Folders stay up to date automatically – new photos appear right away, marked “NEW”
+</en-US>

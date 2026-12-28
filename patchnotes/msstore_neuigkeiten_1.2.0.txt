@@ -1,0 +1,5 @@
+Snap Chronik 1.2
+• Instagram & Facebook: Exporte (HTML/JSON) mit Datum und Ort
+• Social-Daten (Premium): Follower, wer folgt dir nicht zurück, wer hat entfolgt, Freunde, Chats und jede Datenseite mit Suche und CSV
+• 3 neue Designs: Instagram, Facebook, Facebook Hell
+• Fotos fürs Handy freigeben: „Vom PC laden“ in der Android-App

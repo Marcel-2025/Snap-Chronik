@@ -1,0 +1,159 @@
+O Snap Chronik funciona totalmente offline. As tuas fotos nunca saem do teu dispositivo (a não ser que as carregues tu do PC pela tua própria rede Wi-Fi): sem conta, sem anúncios, sem rastreio. Nomes de locais: GeoNames (CC BY 4.0).
+O Snap Chronik funciona totalmente offline. As tuas fotos nunca saem do teu computador. Nomes de locais: GeoNames (CC BY 4.0). Mapa online (opcional): © colaboradores do OpenStreetMap.
+O Snap Chronik não elimina nada: abre uma foto e arruma-a na tua app de galeria.
+O Snap Chronik memoriza as listas de cada exportação (só no teu dispositivo). Transfere uma nova exportação daqui a umas semanas e vês aqui quem é novo e quem deixou de te seguir.
+O Snap Chronik memoriza as listas de cada exportação (só no teu PC). Transfere uma nova exportação daqui a umas semanas e vês aqui quem é novo e quem deixou de te seguir.
+Snap Feed
+Ler Snapchat / Google Fotos / galeria
+Importar Snapchat / Google Fotos / pastas
+Snapchat, Dropbox, Google Fotos … lado a lado, muda com um clique
+Dados do Snapchat
+Exportação do Snapchat, exportação do Google Fotos ou pasta da câmara
+Escolhe uma exportação do Snapchat, do Google Fotos, Dropbox ou a pasta da câmara
+snaps num dia
+Assim obténs os teus dados:
+Dados sociais
+Amarelo sol
+Pôr do sol
+Copiar ordenado
+Ordenação
+Pacote poupança
+Idioma
+Predefinição
+Localização indisponível
+Localizações
+Estatísticas
+Mostrar autocolantes
+Mostrar ou ocultar autocolantes
+Parar
+Esticar
+Ctrl+clique / Shift+clique
+Silenciar
+A procurar duplicados …
+Procurar
+Procurar …
+Procurar: 2020, janeiro 2020, 31.01.2020, vídeo, pasta …
+Super 8
+Tablet ou telemóvel como moldura digital com relógio, ideal na horizontal
+Layout para tablet e vertical, modo tátil
+Layout para tablet e horizontal
+dia
+dias
+dias com fotos
+dias com fotos este mês
+Hora do dia
+Atalhos de teclado
+Partilhar
+Velocidade
+Velocidade 
+Velocidade (< >)
+Velocidade de 3, 5 ou 8 segundos, transições deslizar, desvanecer, zoom
+Toca para sair
+Som ligado
+Som ligado/desligado
+Som desligado
+Ligar som
+Mês de topo
+Modo tátil
+Mostrar relógio
+Mudar o nome
+Vaporwave
+Ligar
+Controlos de vídeo
+Metadados do vídeo
+Vídeo: Espaço/K reproduzir · J/L ±10 s · Shift+←/→ ±5 s · ↑↓ volume · < > velocidade · A formato · P captura · duplo clique ecrã inteiro · botão direito menu
+Vídeos
+Ecrã inteiro
+Ecrã inteiro (duplo clique)
+Do PC (Wi-Fi)
+Carregar do PC
+Há {0} ano
+Há {0} anos
+Álbuns existentes
+Pré-visualização
+Pré-visualização terminada
+Miniaturas
+Floresta
+Floresta · Outono · Lago alpino
+O que o Snapchat deduz sobre ti
+Que ano!
+Muda com a estação do ano
+Seguinte
+Quem não te segue de volta, quem deixou de te seguir, todas as mensagens e cada página de dados, com pesquisa e exportação CSV.
+Quem deixou de te seguir?
+Interesses publicitários
+Anunciantes
+Ferramentas
+Reviver
+Bem-vindo ao Snap Chronik
+O Windows não forneceu a localização. Escolhe o teu local uma vez: só fica guardado neste PC.
+Inverno
+A ler …
+Semanas
+Dia da semana
+Mapa de calor, dias da semana, hora do dia, origens das datas
+Descompacta o ZIP e abre a pasta com «Adicionar pasta». As fotos e vídeos vão para a cronologia, tudo o resto aparece aqui.
+Pagamento pendente: será desbloqueado quando for concluído.
+Escolhe a pasta de destino …
+Zoom
+Adicionar aos favoritos
+Recordação aleatória
+Meses aleatórios
+Para o álbum
+Adicionar ao álbum
+Voltar
+Repor
+atualizado
+a partir dos nomes das tuas pastas
+Deutsch
+pagamento único
+English
+removidos
+Español
+Français
+na vista
+incluído no Premium
+no Snap Chronik
+Italiano
+cancela quando quiseres
+copiados
+vazio
+com local
+com autocolante
+novo
+Nederlands
+Polski
+por dia ativo
+Português
+reparáveis (JPG)
+reparados
+já existentes
+mais (o CSV contém todos)
+{0} entradas
+{0} elemento
+{0} elementos
+{0} recordações
+{0} dias
+{0} removidos dos favoritos
+{0} removidos de «{1}»
+{0} selecionados
+{0} alterados
+{0} adicionados aos favoritos
+{0} adicionados a «{1}»
+{0} cópias a mais. O Snap Chronik não elimina nada: com «Mostrar na pasta» podes arrumar tu mesmo.
+« 10 s para trás
+» 10 s para a frente
+Mais antigos primeiro
+Abre uma foto e toca no coração (ou prime F). As tuas fotos favoritas juntam-se aqui.
+Abre uma foto e toca no coração. As tuas fotos favoritas juntam-se aqui.
+Abre primeiro uma biblioteca.
+Abrir
+Desvanecer
+Visão geral
+Transição
+poupa mais de 50 %
+↕ deslizar
+↺ Desde o início
+−{0} removidos
+▶ Reproduzir
+❚❚ Pausa

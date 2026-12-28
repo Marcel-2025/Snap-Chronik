@@ -1,0 +1,9 @@
+Snap Chronik 1.0.0 – erste Version
+• Snapchat-Memories, Galerie und Ordner als Zeitleiste
+• Feed, Chronik, Rückblick, Karte offline, Alben, Suche
+• Großansicht mit Zoom, Video, Diashow, Infos und Mini-Karte
+• Datum-Prüfer findet falsch einsortierte Fotos
+• 18 Skins mit 30-Sekunden-Vorschau
+• Premium: Jahresrückblick, Datum reparieren, sortiert kopieren, Duplikate, Statistik
+• Pakete Retro Film und Neon Nacht
+• Deutsch und Englisch, Handy und Tablet

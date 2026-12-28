@@ -1,0 +1,79 @@
+[de-DE]
+Neu in 1.5.0:
+• Was kann Snap Chronik? Alle Funktionen mit Tipps, ein Klick bringt dich hin
+• Tipps beim Benutzen, je Bereich einmal
+• An diesem Tag: Erinnerungen von heute vor Jahren oben in Fotos
+• Speicherplatz: Größe je Jahr und größte Dateien
+• Teilen und Belohnungen: XP, Ränge, Erfolge und Premium Testzeit
+• Fertige Werbung und Funktions Karten zum Teilen
+• Entwickler unterstützen jetzt direkt über den Microsoft Store
+
+[en-US]
+New in 1.5.0:
+• What can Snap Chronik do? All features with tips, one click takes you there
+• Tips while you use the app, once per area
+• On this day: memories from this day years ago at the top of Photos
+• Storage: size per year and largest files
+• Sharing and rewards: XP, ranks, achievements and Premium trial time
+• Ready made ads and feature cards to share
+• Support the developer now directly via the Microsoft Store
+
+[es-ES]
+Novedades de 1.5.0:
+• ¿Qué puede hacer Snap Chronik? Todas las funciones con consejos
+• Consejos durante el uso, una vez por zona
+• En este día: recuerdos de hoy hace años arriba en Fotos
+• Espacio: tamaño por año y archivos más grandes
+• Compartir y recompensas: XP, rangos, logros y prueba Premium
+• Anuncios listos y tarjetas de funciones para compartir
+• Apoya al desarrollador ahora directamente en Microsoft Store
+
+[fr-FR]
+Nouveautés 1.5.0 :
+• Que sait faire Snap Chronik ? Toutes les fonctions avec astuces
+• Astuces pendant l'utilisation, une fois par zone
+• Ce jour là : souvenirs d'il y a des années en haut de Photos
+• Stockage : taille par an et plus gros fichiers
+• Partage et récompenses : XP, rangs, succès et essai Premium
+• Pubs prêtes et cartes de fonctions à partager
+• Soutiens le développeur directement via le Microsoft Store
+
+[it-IT]
+Novità 1.5.0:
+• Cosa sa fare Snap Chronik? Tutte le funzioni con consigli
+• Consigli durante l'uso, una volta per area
+• In questo giorno: ricordi di anni fa in cima a Foto
+• Spazio: dimensioni per anno e file più grandi
+• Condivisione e ricompense: XP, ranghi, obiettivi e prova Premium
+• Pubblicità pronte e schede funzione da condividere
+• Sostieni lo sviluppatore direttamente dal Microsoft Store
+
+[nl-NL]
+Nieuw in 1.5.0:
+• Wat kan Snap Chronik? Alle functies met tips, één klik brengt je erheen
+• Tips tijdens gebruik, één keer per onderdeel
+• Op deze dag: herinneringen van jaren geleden bovenaan in Foto's
+• Opslagruimte: grootte per jaar en grootste bestanden
+• Delen en beloningen: XP, rangen, prestaties en Premium proeftijd
+• Kant en klare reclame en functiekaarten om te delen
+• Steun de ontwikkelaar nu direct via de Microsoft Store
+
+[pl-PL]
+Nowość w 1.5.0:
+• Co potrafi Snap Chronik? Wszystkie funkcje z poradami
+• Porady podczas korzystania, raz na sekcję
+• Tego dnia: wspomnienia sprzed lat na górze Zdjęć
+• Miejsce: rozmiar na rok i największe pliki
+• Udostępnianie i nagrody: XP, rangi, osiągnięcia i próba Premium
+• Gotowe reklamy i karty funkcji do udostępniania
+• Wesprzyj twórcę bezpośrednio w Microsoft Store
+
+[pt-PT]
+Novidades 1.5.0:
+• O que faz o Snap Chronik? Todas as funções com dicas
+• Dicas durante o uso, uma vez por área
+• Neste dia: memórias de há anos no topo de Fotos
+• Espaço: tamanho por ano e maiores ficheiros
+• Partilhar e recompensas: XP, patentes, conquistas e teste Premium
+• Anúncios prontos e cartões de funções para partilhar
+• Apoia o programador diretamente pela Microsoft Store

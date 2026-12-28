@@ -1,0 +1,9 @@
+Snap Chronik 1.0.0 – first release
+• Snapchat Memories, gallery and folders as a timeline
+• Feed, timeline, flashbacks, offline map, albums, search
+• Viewer with zoom, video, slideshow, details and mini map
+• Date checker finds misfiled photos
+• 18 skins with a 30-second preview
+• Premium: year in review, fix dates, sorted copy, duplicates, statistics
+• Packs Retro Film and Neon Night
+• German and English, phone and tablet

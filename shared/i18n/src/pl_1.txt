@@ -1,0 +1,170 @@
+ – w pakiecie Premium
++{0} nowych
+1 dzień
+10 motywów premium + Neon Noc
+13 motywów premium + Neon Noc
+7 dni za darmo
+Czerń AMOLED
+Anuluj
+Odrzucone prośby
+Zarządzaj subskrypcją
+Subskrybuj
+Odtwórz
+Aktywne
+Aktywność
+Kolor akcentu
+Albumy
+Albumy powstają z nazw folderów, np. „Wakacje nad jeziorem Garda (lipiec 2019)”.
+Usuń album
+Usunąć album? Zdjęcia zostają w folderze, usuwany jest tylko zbiór.
+Zmień nazwę albumu
+Utworzono album „{0}” z {1} elementami
+Wszystko
+Wszystkie biblioteki, roczne historie, naprawa dat, duplikaty i wszystkie motywy. Podstawowe funkcje pozostaną zawsze darmowe.
+Wszystkie dane
+Wszystkie wykresy
+Wszystkie wykresy w Premium
+Wszystkie listy, czaty i dane w Premium
+Wszystkie foldery, roczne historie, naprawa dat, duplikaty, widok na telefonie i wszystkie motywy. Podstawowe funkcje pozostaną zawsze darmowe.
+Wszystkie pakiety
+Zobacz wszystko
+Zaznacz wszystko
+Przegląd
+Wszystko w Premium
+Skopiuj wszystko do folderów według roku i miesiąca
+Wszystko, co Snapchat zapisał o Tobie – z Twojego eksportu.
+Uruchom „Na telefon” w Snap Chronik na komputerze i wpisz tutaj wyświetlony link. Telefon i komputer muszą być w tej samej sieci Wi-Fi. Zdjęcia zostają na komputerze – nic nie jest kopiowane.
+Na komputerze nie ma jeszcze biblioteki.
+Połącz z komputerem
+Wł.
+Tego dnia
+Prośby
+Animowana historia roku z najlepszym dniem, miesiącem i miejscami
+Utwórz
+Logowania
+Zmień widok
+Zapisz w zdjęciach datę wykonania z eksportu lub nazwy folderu
+Zapisz w zdjęciach datę wykonania z eksportu lub nazwy folderu – z kopią zapasową
+Miejsce wykonania
+Na telefon
+Zorza
+Wył.
+Usuń z albumu
+Usunięto z albumu
+Usuń z ulubionych
+Z Twoich folderów
+Z tego tygodnia nie ma nic z innych lat.
+Wył.: zawsze pokazuj całe zdjęcie
+Wypróbuj
+Zakończ zaznaczanie
+Zacznij zaznaczanie
+Zaznacz
+Automatycznie
+Posty
+Górskie jezioro
+Najlepsza cena
+Ogranicz animacje
+Biblioteka
+Usunąć tę bibliotekę z Snap Chronik? Twoje zdjęcia pozostaną nietknięte, usuwany jest tylko indeks i miniatury.
+Usunąć tę bibliotekę z Snap Chronik? Twoje zdjęcia pozostaną nietknięte.
+Zmień nazwę biblioteki
+Biblioteki
+Wybierz zdjęcia i dodaj je
+Ramka na zdjęcia
+Uruchom ramkę na zdjęcia
+Tryb ramki na zdjęcia
+Format obrazu
+Format obrazu (A)
+Zablokowani
+Poprzednie / następne
+Wybierz czat po lewej.
+Oś czasu
+Oś czasu, „Tego dnia”, mapa, pokaz slajdów i sprawdzanie dat źle posortowanych zdjęć.
+Club
+Cyber
+Kiedyś i dziś
+Dziękujemy! Odblokowano.
+Wygląd
+Wygląd i działanie
+Album jest jeszcze pusty. W „Zdjęciach” przytrzymaj zdjęcie, zaznacz kolejne i dotknij „Do albumu”.
+Motyw zmienia się automatycznie z porą roku
+Data pliku 
+Data pliku (niepewna)
+Nazwa pliku
+Data
+Napraw daty
+Odczytywanie dat
+Sprawdzanie dat (podgląd)
+Źródło daty
+Twój
+Twój najbardziej aktywny dzień
+Oglądaj swoją oś czasu na telefonie przez Wi-Fi – z kodem QR
+Twoje zdjęcia i snapy jako oś czasu – lokalnie, bez chmury, bez konta.
+Twoje najbardziej aktywne dni
+Zobacz demo
+Motyw
+Pakiety motywów
+Motywy
+Motywy – każdy wypróbuj przez 30 sekund
+Szczegóły
+Pokaz slajdów
+Pokaz slajdów i ramka
+Pokaz slajdów po Twojemu
+Wstrzymaj pokaz slajdów
+Uruchom pokaz slajdów
+Pokaz slajdów, ulubione, naklejki
+Tempo pokazu slajdów
+Ta pomoc
+Ten tydzień w poprzednich latach
+Ten sam tydzień z każdego roku obok siebie w kalendarzu
+Ten album jest jeszcze pusty. Przytrzymaj zdjęcie w kanale (lub kliknij prawym przyciskiem), zaznacz zdjęcia i wybierz „Do albumu”.
+Nie obserwujesz nawzajem
+Znajdź duplikaty
+Rogi
+Kanciaste
+Twórz własne albumy: w „Zdjęciach” przytrzymaj zdjęcie, dotknij kolejnych, a potem „Do albumu”.
+Pokaż wprowadzenie
+Dopasuj
+Ustawienia
+Ustawienia → Centrum kont → Pobierz swoje informacje.
+Ustawienia → Moje dane → Wyślij prośbę.
+Wpis
+Zaznacz jeden / zakres
+elementów
+Bliscy znajomi
+Usuń
+Usunięci znajomi
+Przestali Cię obserwować (od ostatniego eksportu)
+Otrzymane prośby
+wspomnień
+wspomnień zapisanych
+Eksport z {0}
+Odczytywanie eksportu …
+Facebook
+Facebook jasny
+Ulubione
+Ulubione
+Kanał, oś czasu, wspomnienia, mapa, albumy
+Gotowe!
+Resetuj filtry
+Nie obserwują Cię nawzajem
+Obserwujący
+Zdjęcia
+Zdjęcia, którym brakuje daty lub których data nie pasuje do nazwy folderu. Bez Ciebie nic nie zostanie zmienione.
+Znajomi
+Wiosna
+Wypełnij
+Na zawsze
+Galeria, eksport Snapchat, Zdjęcia Google … obok siebie, przełączanie jednym dotknięciem
+Przytrzymaj / prawy przycisk
+Obserwowani
+Polubienia
+Kupiono
+Szacowana 
+Wysłane prośby
+Zapisano
+Znajdź identyczne zdjęcia
+Znajdź identyczne zdjęcia we wszystkich folderach
+Google Play nie jest dostępne na tym urządzeniu – darmowa wersja działa w pełni.
+Google Play jest teraz niedostępne. Spróbuj ponownie później.
+Grafit

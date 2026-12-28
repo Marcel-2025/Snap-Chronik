@@ -1,0 +1,57 @@
+{
+  "appId": "dev.flondy.snap.test",
+  "productName": "Snap Chronik TEST",
+  "copyright": "Copyright © 2026 Flondy Dev.",
+  "directories": {
+    "output": "release-test",
+    "buildResources": "build"
+  },
+  "files": [
+    "main.js",
+    "preload.js",
+    "src/**",
+    "renderer/**",
+    "package.json",
+    "!tests/**",
+    "!store/**"
+  ],
+  "extraResources": [],
+  "win": {
+    "icon": "build/icon.ico",
+    "executableName": "SnapChronik",
+    "artifactName": "SnapChronik-TEST-${version}-${os}.${ext}",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      },
+      {
+        "target": "portable",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "signAndEditExecutable": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Snap Chronik TEST",
+    "artifactName": "SnapChronik-TEST-Setup-${version}.exe",
+    "language": "1031"
+  },
+  "portable": {
+    "artifactName": "SnapChronik-TEST-Portable-${version}.exe"
+  },
+  "publish": null,
+  "afterPack": "build/afterPack.js",
+  "extraMetadata": {
+    "scTestBuild": true,
+    "productName": "Snap Chronik TEST"
+  }
+}

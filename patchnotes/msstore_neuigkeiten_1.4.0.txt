@@ -1,0 +1,55 @@
+[de-DE]
+Neu in 1.4.0:
+• 8 Sprachen: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch, Portugiesisch – mit Auswahl von Sprache und Land
+• Gedrückt halten und ziehen markiert mehrere Bilder auf einmal
+• Neu: Feedback & Ideen direkt per E-Mail, App bewerten und teilen, Seite „Über“
+Dazu aus 1.3: Snap-Feed wie bei TikTok, Video-Gesten, eigene Alben, Sortieren und Ordner, die sich von selbst aktualisieren
+
+[en-US]
+New in 1.4.0:
+• 8 languages: German, English, Spanish, French, Italian, Dutch, Polish, Portuguese – with language and country choice
+• Press, hold and drag to select many photos at once
+• New: send feedback & ideas by email, rate and share the app, About page
+Also from 1.3: TikTok-style snap feed, video gestures, your own albums, sorting and folders that update by themselves
+
+[es-ES]
+Novedades en 1.4.0:
+• 8 idiomas: alemán, inglés, español, francés, italiano, neerlandés, polaco y portugués, con elección de idioma y país
+• Mantén pulsado y arrastra para marcar muchas fotos a la vez
+• Nuevo: comentarios e ideas por correo, valorar y compartir la app, página «Acerca de»
+Además, de la 1.3: Snap Feed como en TikTok, gestos de vídeo, álbumes propios, ordenar y carpetas que se actualizan solas
+
+[fr-FR]
+Nouveautés de la 1.4.0 :
+• 8 langues : allemand, anglais, espagnol, français, italien, néerlandais, polonais, portugais, avec choix langue et pays
+• Appui long puis glisser pour sélectionner plusieurs photos d’un coup
+• Nouveau : avis et idées par e-mail, noter et partager l’app, page « À propos »
+Et depuis la 1.3 : Snap Feed façon TikTok, gestes vidéo, albums perso, tri et dossiers qui se mettent à jour tout seuls
+
+[it-IT]
+Novità della 1.4.0:
+• 8 lingue: tedesco, inglese, spagnolo, francese, italiano, olandese, polacco, portoghese, con scelta di lingua e paese
+• Tieni premuto e trascina per selezionare tante foto insieme
+• Nuovo: feedback e idee via e-mail, valuta e condividi l’app, pagina «Informazioni»
+Inoltre dalla 1.3: Snap Feed come su TikTok, gesti video, album personali, ordinamento e cartelle che si aggiornano da sole
+
+[nl-NL]
+Nieuw in 1.4.0:
+• 8 talen: Duits, Engels, Spaans, Frans, Italiaans, Nederlands, Pools, Portugees – met keuze van taal en land
+• Ingedrukt houden en slepen om veel foto’s tegelijk te selecteren
+• Nieuw: feedback en ideeën per e-mail, app beoordelen en delen, pagina „Over”
+Plus uit 1.3: Snap-feed zoals TikTok, videogebaren, eigen albums, sorteren en mappen die zichzelf bijwerken
+
+[pl-PL]
+Nowości w 1.4.0:
+• 8 języków: niemiecki, angielski, hiszpański, francuski, włoski, niderlandzki, polski, portugalski – z wyborem języka i kraju
+• Przytrzymaj i przeciągnij, aby zaznaczyć wiele zdjęć naraz
+• Nowość: opinie i pomysły e-mailem, ocena i udostępnianie aplikacji, strona „O aplikacji”
+Do tego z 1.3: Snap Feed jak w TikToku, gesty wideo, własne albumy, sortowanie i foldery, które same się aktualizują
+
+[pt-PT]
+Novidades da 1.4.0:
+• 8 idiomas: alemão, inglês, espanhol, francês, italiano, neerlandês, polaco, português – com escolha de idioma e país
+• Mantém premido e arrasta para selecionar muitas fotos de uma vez
+• Novo: feedback e ideias por e-mail, avaliar e partilhar a app, página «Sobre»
+E da 1.3: Snap Feed como no TikTok, gestos de vídeo, álbuns próprios, ordenação e pastas que se atualizam sozinhas

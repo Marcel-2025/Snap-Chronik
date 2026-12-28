@@ -1,0 +1,79 @@
+<de-DE>
+Neu in 1.4.3:
+• Privater Bereich: Bilder und Videos dorthin verschieben, danach sind sie nur noch in Snap Chronik zu sehen, nicht mehr in der Galerie
+• Schutz mit der Displaysperre, Mehrfachauswahl
+• Zurück in die Galerie oder endgültig löschen
+• Videos: Touch Menü zum Spulen mit 10 s zurück, Pause und 10 s vor
+• Wischen auf dem Video spult, Bilder und Snap Feed wischen wie bisher
+• Zurück in Alben und Ordnern beendet die App nicht mehr
+</de-DE>
+<en-US>
+New in 1.4.3:
+• Private area: move photos and videos there and they are only visible in Snap Chronik, no longer in the gallery
+• Protected with your screen lock, no screenshots in the private area
+• Back to the gallery or delete permanently
+• Videos: touch menu to skip with 10 s back, pause and 10 s forward
+• Swiping on a video skips, photos and Snap feed swipe as before
+• Multi select in the private area
+• Back in albums and folders no longer closes the app
+</en-US>
+<es-ES>
+Novedades de 1.4.3:
+• Área privada: mueve fotos y vídeos allí y solo se verán en Snap Chronik, ya no en la galería
+• Protegida con el bloqueo de pantalla, sin capturas en el área privada
+• Devolver a la galería o eliminar definitivamente
+• Vídeos: menú táctil para avanzar con 10 s atrás, pausa y 10 s adelante
+• Deslizar sobre el vídeo avanza, fotos y Snap feed como antes
+• Selección múltiple en el área privada
+• Atrás en álbumes y carpetas ya no cierra la app
+</es-ES>
+<fr-FR>
+Nouveautés 1.4.3 :
+• Espace privé : déplace photos et vidéos et elles ne sont visibles que dans Snap Chronik, plus dans la galerie
+• Protégé par le verrouillage de l'écran, pas de captures dans l'espace privé
+• Remettre dans la galerie ou supprimer définitivement
+• Vidéos : menu tactile avec 10 s en arrière, pause et 10 s en avant
+• Glisser sur la vidéo avance, photos et Snap feed comme avant
+• Sélection multiple dans l'espace privé
+• Retour dans les albums et dossiers ne ferme plus l'app
+</fr-FR>
+<it-IT>
+Novità 1.4.3:
+• Area privata: sposta foto e video e saranno visibili solo in Snap Chronik, non più nella galleria
+• Protetta con il blocco schermo, niente screenshot nell'area privata
+• Riporta nella galleria o elimina definitivamente
+• Video: menu touch con 10 s indietro, pausa e 10 s avanti
+• Scorrere sul video avanza, foto e Snap feed come prima
+• Selezione multipla nell'area privata
+• Indietro in album e cartelle non chiude più l'app
+</it-IT>
+<nl-NL>
+Nieuw in 1.4.3:
+• Privé gedeelte: verplaats foto's en video's en ze zijn alleen nog in Snap Chronik te zien, niet meer in de galerij
+• Beveiligd met de schermvergrendeling, geen screenshots in het privé gedeelte
+• Terug naar de galerij of definitief verwijderen
+• Video's: aanraakmenu met 10 s terug, pauze en 10 s vooruit
+• Vegen over de video spoelt, foto's en Snap feed zoals voorheen
+• Meerdere tegelijk kiezen in het privé gedeelte
+• Terug in albums en mappen sluit de app niet meer
+</nl-NL>
+<pl-PL>
+Nowość w 1.4.3:
+• Strefa prywatna: przenieś zdjęcia i filmy, a będą widoczne tylko w Snap Chronik, już nie w galerii
+• Chroniona blokadą ekranu, bez zrzutów ekranu w strefie prywatnej
+• Przywróć do galerii lub usuń na stałe
+• Filmy: menu dotykowe z 10 s do tyłu, pauzą i 10 s do przodu
+• Przesunięcie po filmie przewija, zdjęcia i Snap feed jak dotąd
+• Wybór wielu plików w strefie prywatnej
+• Wstecz w albumach i folderach nie zamyka już aplikacji
+</pl-PL>
+<pt-PT>
+Novidades 1.4.3:
+• Área privada: move fotos e vídeos para lá e só ficam visíveis no Snap Chronik, já não na galeria
+• Protegida com o bloqueio de ecrã, sem capturas na área privada
+• Devolver à galeria ou eliminar definitivamente
+• Vídeos: menu tátil com 10 s atrás, pausa e 10 s à frente
+• Deslizar no vídeo avança, fotos e Snap feed como antes
+• Seleção múltipla na área privada
+• Voltar em álbuns e pastas já não fecha a app
+</pt-PT>

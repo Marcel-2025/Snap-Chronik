@@ -1,0 +1,61 @@
+Snap Chronik: Foto-Zeitreise
+Snapchat, Instagram & Fotos als Zeitreise: Kalender, Karte, offline
+Snap Chronik macht aus deinen Fotos, Videos und Snapchat-Memories eine Zeitreise – komplett offline, ohne Konto und ohne Cloud.
+
+📷 ALLES AN EINEM ORT
+• Handy-Galerie direkt öffnen
+• Snapchat-Export (Memories) einlesen – mit Uhrzeit, Ort und Stickern
+• Instagram- und Facebook-Exporte (HTML oder JSON) mit Datum und Ort
+• Google-Fotos-Exporte und beliebige Foto-Ordner hinzufügen
+• Ordner bleiben automatisch aktuell: neue und gelöschte Bilder erscheinen sofort, ohne neu einzulesen – neue sind mit „NEU“ markiert
+• Vom PC laden: Fotos aus Snap Chronik für Windows im eigenen WLAN ansehen – ohne Kopieren
+
+🗓️ ERINNERUNGEN WIEDER ERLEBEN
+• Feed nach Tagen, immer das ganze Bild, Leiste mit Jahren und Monaten
+• Snap-Feed: Fotos und Videos im Vollbild, hoch und runter wischen wie bei TikTok
+• Kalender, Chronik, Rückblick „An diesem Tag“ und Offline-Karte mit Pins
+• Großansicht mit Zoom, wischen zum nächsten Bild und Diashow
+
+🎬 VIDEOS WIE IM PLAYER
+• Doppeltippen links/rechts: 10 Sekunden zurück/vor
+• Gedrückt halten: doppeltes Tempo
+• Wischen: Lautstärke und Helligkeit
+• Tempo 0,5–2×, Bildformat, Screenshot aus dem Video
+
+✅ AUSWÄHLEN UND ORDNEN
+• Bild gedrückt halten und ziehen: mehrere auf einmal markieren, „Alle auswählen“
+• Eigene Alben anlegen, Bilder hinzufügen und entfernen
+• Sortieren nach Datum, Name oder Größe, Filter nach Quelle
+• Favoriten, Suche nach Datum, Monat oder Ort
+
+👥 SOCIAL-DATEN (Premium)
+• Instagram: Follower, Gefolgt, wer folgt dir nicht zurück
+• Wer ist neu und wer hat dir entfolgt – Vergleich deiner Exporte, nur auf dem Gerät
+• Facebook-Freunde, alle Chats und jede Datenseite mit Suche und CSV
+
+🛠️ ORDNUNG SCHAFFEN
+• Der Datum-Prüfer findet Fotos ohne Datum oder mit falschem Datum
+• Premium: Datum reparieren, nach Jahr und Monat sortiert kopieren, Duplikate finden
+
+📱 FÜR HANDY UND TABLET
+• Seitenleiste mit allen Bereichen, optimiert für Tablets im Quer- und Hochformat
+• 8 Sprachen: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch, Portugiesisch
+
+🎨 28 DESIGNS
+• Gratis: Sonnengelb, Hell und AMOLED Schwarz
+• Jedes Design 30 Sekunden kostenlos ausprobieren
+• Design-Pakete Retro Film, Neon Nacht und Natur
+
+⭐ PREMIUM (Abo oder einmal kaufen)
+• Beliebig viele Bibliotheken
+• Jahresrückblick als animierte Story
+• Damals & heute: dieselbe Woche aus allen Jahren
+• Bilderrahmen-Modus mit Uhr
+• Diashow-Übergänge, Saison-Design, eigene Akzentfarbe, alle Statistiken
+Die Grundfunktionen bleiben für immer kostenlos.
+Käufe gelten für Windows.
+
+🔒 PRIVAT
+Deine Fotos und Daten bleiben auf deinem Gerät. Kein Konto, keine Werbung, kein Tracking.
+
+Hinweis: Snap Chronik ist eine unabhängige App und steht in keiner Verbindung zu Snap Inc., Meta oder Google. Snapchat ist eine Marke von Snap Inc., Instagram und Facebook sind Marken von Meta Platforms, Inc.

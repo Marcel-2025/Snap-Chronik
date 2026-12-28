@@ -1,0 +1,159 @@
+Snap Chronik działa całkowicie offline. Twoje zdjęcia nigdy nie opuszczają urządzenia (chyba że sam wczytasz je z komputera przez własną sieć Wi-Fi) – bez konta, bez reklam, bez śledzenia. Nazwy miejsc: GeoNames (CC BY 4.0).
+Snap Chronik działa całkowicie offline. Twoje zdjęcia nigdy nie opuszczają komputera. Nazwy miejsc: GeoNames (CC BY 4.0). Mapa online (opcjonalnie): © współtwórcy OpenStreetMap.
+Snap Chronik niczego nie usuwa – otwórz zdjęcie i uporządkuj je w aplikacji galerii.
+Snap Chronik zapamiętuje listy z każdego eksportu (tylko na Twoim urządzeniu). Pobierz nowy eksport za kilka tygodni – wtedy zobaczysz tutaj, kto jest nowy, a kto przestał Cię obserwować.
+Snap Chronik zapamiętuje listy z każdego eksportu (tylko na Twoim komputerze). Pobierz nowy eksport za kilka tygodni – wtedy zobaczysz tutaj, kto jest nowy, a kto przestał Cię obserwować.
+Snap Feed
+Wczytaj Snapchat / Zdjęcia Google / galerię
+Importuj Snapchat / Zdjęcia Google / foldery
+Snapchat, Dropbox, Zdjęcia Google … obok siebie, przełączanie jednym kliknięciem
+Dane Snapchat
+Eksport Snapchat, eksport Zdjęć Google lub folder aparatu
+Wybierz eksport Snapchat, eksport Zdjęć Google, Dropbox lub folder aparatu
+snapów jednego dnia
+Jak uzyskać swoje dane:
+Dane społecznościowe
+Słoneczny żółty
+Zachód słońca
+Kopiuj z sortowaniem
+Sortowanie
+Pakiet oszczędnościowy
+Język
+Domyślne
+Lokalizacja niedostępna
+Lokalizacje
+Statystyki
+Pokazuj naklejki
+Pokaż lub ukryj naklejki
+Zatrzymaj
+Rozciągnij
+Ctrl+klik / Shift+klik
+Wycisz
+Szukanie duplikatów …
+Szukaj
+Szukaj …
+Szukaj: 2020, styczeń 2020, 31.01.2020, film, folder …
+Super 8
+Tablet lub telefon jako cyfrowa ramka na zdjęcia z zegarem – najlepiej poziomo
+Układ dla tabletu i pionu, tryb dotykowy
+Układ dla tabletu i poziomu
+dzień
+dni
+dni ze zdjęciami
+dni ze zdjęciami w tym miesiącu
+Pora dnia
+Skróty klawiszowe
+Udostępnij
+Tempo
+Tempo 
+Tempo (< >)
+Tempo 3, 5 lub 8 sekund, przejścia: przesunięcie, przenikanie, zoom
+Dotknij, aby zakończyć
+Dźwięk wł.
+Dźwięk wł./wył.
+Dźwięk wył.
+Włącz dźwięk
+Najlepszy miesiąc
+Tryb dotykowy
+Pokaż zegar
+Zmień nazwę
+Vaporwave
+Połącz
+Sterowanie wideo
+Metadane wideo
+Wideo: Spacja/K odtwarzanie · J/L ±10 s · Shift+←/→ ±5 s · ↑↓ głośność · < > tempo · A format · P zrzut ekranu · dwuklik pełny ekran · prawy przycisk menu
+Filmy
+Pełny ekran
+Pełny ekran (dwuklik)
+Z komputera (Wi-Fi)
+Wczytaj z komputera
+{0} rok temu
+{0} lat temu
+Istniejące albumy
+Podgląd
+Podgląd zakończony
+Miniatury
+Las
+Las · Jesień · Górskie jezioro
+Co Snapchat o Tobie wnioskuje
+Co za rok!
+Zmienia się z porą roku
+Dalej
+Kto nie obserwuje Cię nawzajem, kto przestał Cię obserwować, wszystkie wiadomości i każda strona danych – z wyszukiwaniem i eksportem CSV.
+Kto przestał Cię obserwować?
+Zainteresowania reklamowe
+Reklamodawcy
+Narzędzia
+Przeżyj to jeszcze raz
+Witaj w Snap Chronik
+Windows nie podał lokalizacji. Wybierz raz swoje miejsce – zostanie zapisane tylko na tym komputerze.
+Zima
+Wczytywanie …
+Tygodnie
+Dzień tygodnia
+Mapa cieplna, dni tygodnia, pora dnia, źródła dat
+Rozpakuj ZIP i otwórz folder przez „Dodaj folder”. Zdjęcia i filmy trafią na oś czasu, wszystko inne pojawi się tutaj.
+Płatność w toku – zostanie odblokowana po zakończeniu.
+Wybierz folder docelowy …
+Zoom
+Dodaj do ulubionych
+Losowe wspomnienie
+Losowe miesiące
+Do albumu
+Dodaj do albumu
+Wstecz
+Resetuj
+zaktualizowano
+z nazw Twoich folderów
+Deutsch
+płatność jednorazowa
+English
+usunięto
+Español
+Français
+w widoku
+w pakiecie Premium
+w Snap Chronik
+Italiano
+możesz anulować w każdej chwili
+skopiowano
+pusty
+z lokalizacją
+z naklejką
+nowe
+Nederlands
+Polski
+na aktywny dzień
+Português
+do naprawy (JPG)
+naprawiono
+już istnieje
+więcej (CSV zawiera wszystkie)
+Wpisy: {0}
+{0} element
+Elementy: {0}
+Wspomnienia: {0}
+Dni: {0}
+Usunięto z ulubionych: {0}
+Usunięto z „{1}”: {0}
+Zaznaczono: {0}
+Zmieniono: {0}
+Dodano do ulubionych: {0}
+Dodano do „{1}”: {0}
+Nadmiarowe kopie: {0}. Snap Chronik niczego nie usuwa – przez „Pokaż w folderze” możesz posprzątać sam.
+« 10 s wstecz
+» 10 s naprzód
+Najstarsze najpierw
+Otwórz zdjęcie i dotknij serca (lub naciśnij F). Tu zbierają się Twoje ulubione zdjęcia.
+Otwórz zdjęcie i dotknij serca. Tu zbierają się Twoje ulubione zdjęcia.
+Najpierw otwórz bibliotekę.
+Otwórz
+Przenikanie
+Przegląd
+Przejście
+oszczędzasz ponad 50 %
+↕ przesuń
+↺ Od początku
+−{0} usunięto
+▶ Odtwórz
+❚❚ Pauza

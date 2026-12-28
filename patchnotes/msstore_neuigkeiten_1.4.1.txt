@@ -1,0 +1,79 @@
+[de-DE]
+Neu in 1.4.1:
+• Neue Ordneransicht: Ordner aufklappen und antippen, Fotos zeigt nur diesen Ordner
+• Ordner ausblenden, z. B. Bildschirmfotos, auch direkt aus der Infoansicht
+• Mehrfachauswahl: ganze Tage mit einem Tipp auswählen
+• Alben aus Ordnern öffnen jetzt den Feed
+• Ordner einer Bibliothek wechseln oder die Bibliothek entfernen
+• Vorschaubilder erscheinen schneller
+• Größere Scrollleiste für die Maus
+
+[en-US]
+New in 1.4.1:
+• New folder view: expand a folder and tap it, Photos shows only that folder
+• Hide folders, e.g. screenshots, also right from the Info panel
+• Multi-select: select whole days with one tap
+• Albums from folders now open the feed
+• Change a library’s folder or remove the library
+• Thumbnails appear faster
+• Bigger scrollbar for the mouse
+
+[es-ES]
+Novedades en 1.4.1:
+• Nueva vista de carpetas: despliega una carpeta y tócala; Fotos muestra solo esa carpeta
+• Oculta carpetas, p. ej. capturas de pantalla, también desde Info
+• Selección múltiple: elige días completos con un toque
+• Los álbumes de carpetas abren ahora el feed
+• Cambiar la carpeta de una biblioteca o quitarla
+• Las miniaturas aparecen más rápido
+• Barra de desplazamiento más grande para el ratón
+
+[fr-FR]
+Nouveautés de la 1.4.1 :
+• Nouvelle vue des dossiers : déplie un dossier et touche-le, Photos n’affiche que ce dossier
+• Masquer des dossiers, p. ex. captures d’écran, aussi depuis Infos
+• Sélection multiple : des journées entières en un geste
+• Les albums de dossiers ouvrent maintenant le fil
+• Changer le dossier d’une bibliothèque ou la retirer
+• Les miniatures s’affichent plus vite
+• Barre de défilement plus grande pour la souris
+
+[it-IT]
+Novità della 1.4.1:
+• Nuova vista cartelle: espandi una cartella e toccala, Foto mostra solo quella cartella
+• Nascondi cartelle, es. screenshot, anche direttamente da Info
+• Selezione multipla: interi giorni con un tocco
+• Gli album dalle cartelle ora aprono il feed
+• Cambia la cartella di una libreria o rimuovila
+• Le anteprime appaiono più velocemente
+• Barra di scorrimento più grande per il mouse
+
+[nl-NL]
+Nieuw in 1.4.1:
+• Nieuwe mappenweergave: map uitklappen en aantikken, Foto's toont alleen die map
+• Mappen verbergen, bijv. schermafbeeldingen, ook direct vanuit Info
+• Meervoudige selectie: hele dagen met één tik
+• Albums uit mappen openen nu de feed
+• Map van een bibliotheek wijzigen of de bibliotheek verwijderen
+• Miniaturen verschijnen sneller
+• Grotere scrollbalk voor de muis
+
+[pl-PL]
+Nowości w 1.4.1:
+• Nowy widok folderów: rozwiń folder i dotknij go, Zdjęcia pokażą tylko ten folder
+• Ukrywanie folderów, np. zrzutów ekranu, także prosto z Informacji
+• Wielokrotny wybór: całe dni jednym dotknięciem
+• Albumy z folderów otwierają teraz kanał
+• Zmiana folderu biblioteki lub jej usunięcie
+• Miniatury pojawiają się szybciej
+• Większy pasek przewijania dla myszy
+
+[pt-PT]
+Novidades na 1.4.1:
+• Nova vista de pastas: expanda uma pasta e toque nela, Fotos mostra só essa pasta
+• Ocultar pastas, p. ex. capturas de ecrã, também a partir de Informações
+• Seleção múltipla: dias inteiros com um toque
+• Os álbuns de pastas abrem agora o feed
+• Mudar a pasta de uma biblioteca ou removê-la
+• As miniaturas aparecem mais depressa
+• Barra de deslocamento maior para o rato

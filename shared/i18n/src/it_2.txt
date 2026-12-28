@@ -1,0 +1,160 @@
+Gratis
+Gratis e Premium
+Vista intera
+gruppi di duplicati
+Pulsanti più grandi per tablet
+Prima i più grandi
+Condivisione col telefono interrotta
+Galleria del telefono
+Imposta luogo di residenza
+Chiaro
+Autunno
+Oggi
+Oggi non ci sono ricordi degli anni passati.
+Qui non ci sono snap
+Qui è tutto a posto.
+Guida
+Io
+Mostra nel feed
+Il link contiene una chiave: senza di essa gli altri dispositivi in rete non vedono nulla. Resta attivo finché non lo interrompi o chiudi Snap Chronik.
+Mostra nella cartella
+In questa libreria non ci sono foto con luogo.
+In questa libreria non ci sono dati Snapchat.
+In questa libreria non c’è ancora nessuna esportazione.
+Info
+Instagram
+Instagram, Facebook e Snapchat: chi non ricambia il follow, chi ha smesso di seguirti, tutte le chat e i dati, CSV
+Instagram, Facebook e Snapchat: tutto ciò che contiene la tua esportazione.
+Anno
+Anni, giorni della settimana, ora del giorno, origine delle date
+Riepilogo dell’anno
+Riepilogo «Wrapped»
+Qualsiasi cartella
+Annuale
+Dimensione riquadri
+Riempi i riquadri
+Caffè
+Calendario
+Calendario con mappa di calore
+Mappa
+Acquisto non completato (codice {0}).
+Acquista
+Nessuna data
+Togli dai preferiti
+Nessun luogo salvato
+Nessuno
+Nessuna chat nell’esportazione.
+Nessun duplicato trovato.
+Nessuna foto in questo giorno.
+Nessuna foto con luogo.
+Nessun video in questa selezione.
+Nessun indirizzo Wi-Fi/LAN trovato.
+Nessuna cartella con nome: gli album nascono dai nomi delle cartelle, come «Vacanze sul lago di Garda (luglio 2019)».
+Fiori di ciliegio
+Kodak Gold
+Commenti
+Centro gestione account → Le tue informazioni e autorizzazioni → Scarica le tue informazioni (HTML o JSON, «Dall’inizio»).
+Account
+Account creato
+Gli acquisti sono disponibili nella versione di Snap Chronik del Microsoft Store. Questa versione setup/portable contiene tutte le funzioni gratuite.
+Acquisti ripristinati
+Ripristina acquisti
+grana e cornici
+Smesso di seguire di recente (da te)
+Volume
+Spazio
+Spazio: presentazione
+Link non riconosciuto: inserisci il link di «Sul telefono» mostrato sul PC.
+Elenchi
+Iniziamo
+Elimina
+Altro
+Più librerie
+La mia posizione
+I miei album
+Apri Microsoft Store
+Mescola
+Scansiona con la fotocamera del telefono (stessa rete Wi-Fi di questo PC). Windows potrebbe chiedere una volta l’accesso alla rete: scegli «Consenti».
+Mezzanotte
+Mezzanotte, Oceano, Aurora, Neon, Fiori di ciliegio … e il tuo colore principale
+Mezzanotte, Oceano, Aurora, Pastello, Mono, Caffè … e il tuo colore principale
+Mese
+Mesi (mappa di calore)
+Mensile
+Mono
+NUOVO
+Messaggi
+Nome
+Nome (A–Z)
+Nome del nuovo album
+Cerca nome …
+Nome, ad es. Vacanze 2024
+Natura
+Neon
+Rileggi
+Nuovi follower
+Nuovi follower all’anno
+Nuovi amici
+Nuovi amici all’anno
+Immagini e video nuovi o eliminati compaiono da soli, senza rileggere.
+Mostra subito i file nuovi, modificati ed eliminati, senza rileggere
+Nuovo album
+Prima i più recenti
+Non più amici
+Nessun risultato.
+Ancora nessun preferito
+Solo preferiti
+Solo video
+Viene eliminato solo l’album: le tue foto e i tuoi video restano.
+Richieste in sospeso
+Senza autorizzazione la galleria non può essere letta.
+Mappa online
+Cartella
+Mantieni le cartelle aggiornate automaticamente
+Aggiungi cartella
+Cambia cartella
+Ricerca nelle cartelle
+Scegli cartella
+Cartella «La data non corrisponde»
+Cartella: 
+Nome della cartella (stimata)
+Cerca luogo …
+luoghi
+Oceano
+PC non raggiungibile. Stessa rete Wi-Fi? «Sul telefono» è avviato sul PC?
+PC, tablet o secondo schermo come cornice digitale con orologio
+Non corrisponde alla cartella
+Pastello
+Pausa
+Persone
+fai clic su un segnaposto per i dettagli
+tocca un segnaposto
+Riproduci/pausa (Spazio, K)
+Polaroid
+I prezzi provengono da Google Play. Gli abbonamenti si rinnovano automaticamente e si possono disdire in qualsiasi momento su Google Play.
+Sblocca Premium
+All’anno
+Controlla
+Correggi
+La correzione funziona per le librerie di cartelle (con permesso di scrittura).
+Correzione, copia ordinata e duplicati sono disponibili nell’app desktop.
+Retro + Neon + Natura, 9 design
+Arrotondati
+Ricordi
+Design stagionale
+Design stagionali
+Sabbia
+Scorri
+Chiudi
+Scrive la data di scatto in {0} file JPG. Le immagini in sé restano invariate.
+Scrive la data di scatto in {0} file JPG. Prima viene creato un backup di ogni file, la data del file resta la stessa.
+Screenshot
+Screenshot (P)
+Screenshot salvato
+Screenshot salvato (Immagini/Snap Chronik)
+Screenshot salvato: {0}
+Screenshot non possibile
+Dal
+Dall’ultima esportazione ({0})
+Negozio
+Guarda la stessa settimana di ogni anno fianco a fianco.

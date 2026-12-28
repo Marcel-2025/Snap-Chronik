@@ -1,0 +1,64 @@
+<de-DE>
+Neu in 1.4.6:
+• Immer das ganze Bild: keine Ausschnitte mehr in Fotos, Privat und Alben
+• Neue Filter Hochformat und Querformat, auch für Videos
+• Zeitleiste ein und aus: ohne Tage als ein durchgehendes Raster
+• Kompakt: kleine Kacheln für den schnellen Überblick
+• Alles direkt oben in Fotos und in den Einstellungen
+</de-DE>
+<en-US>
+New in 1.4.6:
+• Always the whole picture: no more cropping in Photos, Private and albums
+• New Portrait and Landscape filters, for videos too
+• Timeline on and off: without days as one continuous grid
+• Compact: small tiles for a quick overview
+• Everything right at the top of Photos and in Settings
+</en-US>
+<es-ES>
+Novedades de 1.4.6:
+• Siempre la imagen completa: sin recortes en Fotos, Privado y álbumes
+• Nuevos filtros Vertical y Horizontal, también para vídeos
+• Línea de tiempo activada o no: sin días como una cuadrícula continua
+• Compacto: miniaturas pequeñas para ver todo rápido
+• Todo arriba en Fotos y en Ajustes
+</es-ES>
+<fr-FR>
+Nouveautés 1.4.6 :
+• Toujours l'image entière : plus de recadrage dans Photos, Privé et albums
+• Nouveaux filtres Portrait et Paysage, aussi pour les vidéos
+• Frise chronologique activable : sans jours en une grille continue
+• Compact : petites vignettes pour tout voir vite
+• Tout en haut de Photos et dans les réglages
+</fr-FR>
+<it-IT>
+Novità 1.4.6:
+• Sempre l'immagine intera: niente più ritagli in Foto, Privato e album
+• Nuovi filtri Verticale e Orizzontale, anche per i video
+• Cronologia attivabile: senza giorni come griglia continua
+• Compatto: riquadri piccoli per una panoramica veloce
+• Tutto in alto in Foto e nelle impostazioni
+</it-IT>
+<nl-NL>
+Nieuw in 1.4.6:
+• Altijd de hele afbeelding: niet meer bijgesneden in Foto's, Privé en albums
+• Nieuwe filters Staand en Liggend, ook voor video's
+• Tijdlijn aan en uit: zonder dagen als één doorlopend raster
+• Compact: kleine tegels voor een snel overzicht
+• Alles bovenaan in Foto's en in de instellingen
+</nl-NL>
+<pl-PL>
+Nowość w 1.4.6:
+• Zawsze cały obraz: koniec z przycinaniem w Zdjęciach, Prywatnych i albumach
+• Nowe filtry Pionowe i Poziome, także dla filmów
+• Oś czasu włącz lub wyłącz: bez dni jako jedna ciągła siatka
+• Kompaktowo: małe kafelki dla szybkiego przeglądu
+• Wszystko u góry w Zdjęciach i w ustawieniach
+</pl-PL>
+<pt-PT>
+Novidades 1.4.6:
+• Sempre a imagem inteira: sem cortes em Fotos, Privado e álbuns
+• Novos filtros Vertical e Horizontal, também para vídeos
+• Cronologia ligada ou desligada: sem dias numa grelha contínua
+• Compacto: miniaturas pequenas para uma vista rápida
+• Tudo no topo de Fotos e nas definições
+</pt-PT>

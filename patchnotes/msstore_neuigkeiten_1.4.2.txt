@@ -1,0 +1,72 @@
+[de-DE]
+Neu in 1.4.2:
+• Neue Knöpfe oben: Screenshot (Strg+F12), Aufnahme, Teilen und Screenshots Ordner mit Zähler
+• Bildschirmaufnahme als MP4: App Fenster oder ganzer Bildschirm, mit Countdown
+• Werbeformat 9:16 und 4:5 für Aufnahmen
+• Neue Ansicht zum Teilen mit Karte für Feed und Story samt QR Code
+• Drei Nachrichtenvorlagen, Link zu Microsoft Store, Google Play oder Flondy Store
+• Alles bleibt lokal in Bilder\Flondy\Snap Chronik
+
+[en-US]
+New in 1.4.2:
+• New buttons at the top: screenshot (Ctrl+F12), recording, share and screenshots folder with counter
+• Screen recording as MP4: app window or entire screen, with countdown
+• Ad formats 9:16 and 4:5 for recordings
+• New share view with a card for feed and story including QR code
+• Three message templates, link to Microsoft Store, Google Play or Flondy Store
+• Everything stays local in Pictures\Flondy\Snap Chronik
+
+[es-ES]
+Novedades de 1.4.2:
+• Nuevos botones arriba: captura (Ctrl+F12), grabación, compartir y carpeta de capturas con contador
+• Grabación de pantalla en MP4: ventana de la app o pantalla completa, con cuenta atrás
+• Formatos publicitarios 9:16 y 4:5 para grabaciones
+• Nueva vista para compartir con tarjeta para feed y story con código QR
+• Tres plantillas de mensaje, enlace a Microsoft Store, Google Play o Flondy Store
+• Todo queda en local en Imágenes\Flondy\Snap Chronik
+
+[fr-FR]
+Nouveautés 1.4.2 :
+• Nouveaux boutons en haut : capture (Ctrl+F12), enregistrement, partage et dossier des captures avec compteur
+• Enregistrement d'écran en MP4 : fenêtre de l'app ou écran entier, avec compte à rebours
+• Formats pub 9:16 et 4:5 pour les enregistrements
+• Nouvelle vue de partage avec carte pour feed et story et code QR
+• Trois modèles de message, lien vers Microsoft Store, Google Play ou Flondy Store
+• Tout reste en local dans Images\Flondy\Snap Chronik
+
+[it-IT]
+Novità 1.4.2:
+• Nuovi pulsanti in alto: screenshot (Ctrl+F12), registrazione, condivisione e cartella screenshot con contatore
+• Registrazione dello schermo in MP4: finestra dell'app o schermo intero, con conto alla rovescia
+• Formati promo 9:16 e 4:5 per le registrazioni
+• Nuova vista di condivisione con scheda per feed e storia con codice QR
+• Tre modelli di messaggio, link a Microsoft Store, Google Play o Flondy Store
+• Tutto resta in locale in Immagini\Flondy\Snap Chronik
+
+[nl-NL]
+Nieuw in 1.4.2:
+• Nieuwe knoppen bovenaan: screenshot (Ctrl+F12), opname, delen en screenshotmap met teller
+• Schermopname als MP4: appvenster of volledig scherm, met aftellen
+• Advertentieformaat 9:16 en 4:5 voor opnames
+• Nieuwe deelweergave met kaart voor feed en story met QR code
+• Drie berichtsjablonen, link naar Microsoft Store, Google Play of Flondy Store
+• Alles blijft lokaal in Afbeeldingen\Flondy\Snap Chronik
+
+[pl-PL]
+Nowość w 1.4.2:
+• Nowe przyciski u góry: zrzut ekranu (Ctrl+F12), nagrywanie, udostępnianie i folder zrzutów z licznikiem
+• Nagrywanie ekranu do MP4: okno aplikacji lub cały ekran, z odliczaniem
+• Format reklamowy 9:16 i 4:5 dla nagrań
+• Nowy widok udostępniania z kartą do feedu i relacji z kodem QR
+• Trzy szablony wiadomości, link do Microsoft Store, Google Play lub Flondy Store
+• Wszystko zostaje lokalnie w Obrazy\Flondy\Snap Chronik
+
+[pt-PT]
+Novidades 1.4.2:
+• Novos botões no topo: captura (Ctrl+F12), gravação, partilha e pasta de capturas com contador
+• Gravação de ecrã em MP4: janela da app ou ecrã inteiro, com contagem decrescente
+• Formatos de anúncio 9:16 e 4:5 para gravações
+• Nova vista de partilha com cartão para feed e story com código QR
+• Três modelos de mensagem, link para Microsoft Store, Google Play ou Flondy Store
+• Tudo fica local em Imagens\Flondy\Snap Chronik
+

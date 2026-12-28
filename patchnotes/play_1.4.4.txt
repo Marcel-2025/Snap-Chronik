@@ -1,0 +1,56 @@
+<de-DE>
+Neu in 1.4.4:
+• Privater Bereich löscht nichts mehr: Bilder und Videos bleiben in deiner Galerie und werden nur in Snap Chronik ausgeblendet
+• Privat jetzt gut zu finden: Chip „Privat“ in Fotos, im Menü ⋯ und am Tablet oben
+• Wieder in Fotos zeigen mit einem Tipp, auch mehrere auf einmal
+• Neu: Mehr Apps von Flondy Dev. mit allen PC Apps im Microsoft Store, Link direkt an den PC senden
+</de-DE>
+<en-US>
+New in 1.4.4:
+• Private area no longer deletes anything: photos and videos stay in your gallery and are only hidden in Snap Chronik
+• Private is now easy to find: “Private” chip in Photos, in the ⋯ menu and at the top on tablets
+• Show in Photos again with one tap, several at once too
+• New: More apps by Flondy Dev. with all PC apps in the Microsoft Store, send the link straight to your PC
+</en-US>
+<es-ES>
+Novedades de 1.4.4:
+• El área privada ya no elimina nada: fotos y vídeos siguen en tu galería y solo se ocultan en Snap Chronik
+• Privado ahora es fácil de encontrar: chip «Privado» en Fotos, en el menú ⋯ y arriba en tabletas
+• Mostrar de nuevo en Fotos con un toque, también varios a la vez
+• Nuevo: Más apps de Flondy Dev. con todas las apps de PC en Microsoft Store, envía el enlace a tu PC
+</es-ES>
+<fr-FR>
+Nouveautés 1.4.4 :
+• L'espace privé ne supprime plus rien : photos et vidéos restent dans ta galerie et sont seulement masquées dans Snap Chronik
+• Privé est facile à trouver : chip « Privé » dans Photos, dans le menu ⋯ et en haut sur tablette
+• Réafficher dans Photos en un geste, plusieurs à la fois aussi
+• Nouveau : Plus d'apps de Flondy Dev. avec toutes les apps PC du Microsoft Store, envoie le lien sur ton PC
+</fr-FR>
+<it-IT>
+Novità 1.4.4:
+• L'area privata non elimina più nulla: foto e video restano nella galleria e vengono solo nascosti in Snap Chronik
+• Privato ora è facile da trovare: chip «Privato» in Foto, nel menu ⋯ e in alto sui tablet
+• Mostra di nuovo in Foto con un tocco, anche più elementi insieme
+• Nuovo: Altre app di Flondy Dev. con tutte le app per PC nel Microsoft Store, invia il link al PC
+</it-IT>
+<nl-NL>
+Nieuw in 1.4.4:
+• Het privé gedeelte verwijdert niets meer: foto's en video's blijven in je galerij en worden alleen in Snap Chronik verborgen
+• Privé is nu makkelijk te vinden: chip „Privé” in Foto's, in het menu ⋯ en bovenaan op tablets
+• Weer in Foto's tonen met één tik, ook meerdere tegelijk
+• Nieuw: Meer apps van Flondy Dev. met alle pc apps in de Microsoft Store, stuur de link naar je pc
+</nl-NL>
+<pl-PL>
+Nowość w 1.4.4:
+• Strefa prywatna niczego już nie usuwa: zdjęcia i filmy zostają w galerii i są tylko ukryte w Snap Chronik
+• Prywatne łatwo znaleźć: przycisk „Prywatne” w Zdjęciach, w menu ⋯ i u góry na tabletach
+• Pokaż znowu w Zdjęciach jednym dotknięciem, także kilka naraz
+• Nowość: Więcej aplikacji Flondy Dev. ze wszystkimi aplikacjami na PC w Microsoft Store, wyślij link na PC
+</pl-PL>
+<pt-PT>
+Novidades 1.4.4:
+• A área privada já não elimina nada: fotos e vídeos ficam na tua galeria e só ficam ocultos no Snap Chronik
+• Privado agora é fácil de encontrar: chip «Privado» em Fotos, no menu ⋯ e em cima nos tablets
+• Mostrar de novo em Fotos com um toque, também vários de uma vez
+• Novo: Mais apps da Flondy Dev. com todas as apps para PC na Microsoft Store, envia o link para o teu PC
+</pt-PT>
