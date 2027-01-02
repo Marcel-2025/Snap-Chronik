@@ -363,7 +363,7 @@ const FIX = path.join(__dirname, 'fixture');
   await test('1.5.0: Tipps und Fortschritt', () => {
     const G = require('../renderer/lib/guide.js');
     assert.strictEqual(G.tipFor('cal', ['tip_cal']), null); assert.strictEqual(G.tipFor('social', []), null);
-    assert.strictEqual(G.ENTRIES.length, 15); assert.strictEqual(G.tried(['used_feed', 'used_cal', 'tip_map']), 3);
+    assert.strictEqual(G.ENTRIES.length, 16); assert.strictEqual(G.tried(['used_feed', 'used_cal', 'tip_map']), 3);
   });
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(`\n${pass} bestanden, ${fail} fehlgeschlagen, ${skipped} übersprungen`);

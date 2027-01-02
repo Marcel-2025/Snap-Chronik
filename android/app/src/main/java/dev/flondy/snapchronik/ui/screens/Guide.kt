@@ -196,7 +196,9 @@ fun StorageScreen(vm: MainViewModel) {
                     }
                 }
             }
-            Text(tr("Tipp: Tippe eine Datei an, um sie anzusehen. Löschen kannst du sie danach in deiner Galerie."), color = p.muted, fontSize = 12.sp)
+            Text(tr("Tipp: Tippe eine Datei an und lösche sie über 🗑. Sie liegt dann im Papierkorb, bis du ihn leerst."), color = p.muted, fontSize = 12.sp)
+            if (vm.trashCount > 0) Text("🗑 " + tr("Papierkorb") + ": " + tr("{0} Dateien", vm.trashCount) + " · " + Guide.fmtSize(vm.trashItems.sumOf { it.size }) + "  ›", color = p.acc, fontWeight = FontWeight.SemiBold, fontSize = 13.sp,
+                modifier = Modifier.clip(RoundedCornerShape(12.dp)).clickable { vm.storageOpen = false; vm.openTrash() }.padding(vertical = 6.dp).testTag("storage_trash"))
             Spacer(Modifier.height(20.dp))
         }
     }

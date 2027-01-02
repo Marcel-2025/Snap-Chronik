@@ -1,51 +1,26 @@
-Wszystkie zdjęcia z lokalizacją na mapie, nazwy miejsc także offline.
-Wszystkie zdjęcia i filmy według dni, z filtrami zdjęć, filmów, pionu i poziomu.
-Wszystkie funkcje
-Wszystkie funkcje z poradami. Kliknij „Wypróbuj”, aby od razu tam przejść.
-Wszystkie funkcje z poradami. Dotknij „Wypróbuj”, aby od razu tam przejść.
-Wszystkie lata na jednym ekranie z paskami miesięcy.
-Obejrzyj jako pokaz slajdów
-Tego dnia, najaktywniejsze dni i podsumowanie roku jako relacja.
-Ukryj zdjęcia we wszystkich widokach, chronione kodem PIN.
-Sprawdź daty
-Twoje urządzenie staje się cyfrową ramką z zegarem.
-Twoje zdjęcia i filmy na pełnym ekranie do przewijania.
-Ulubione zdjęcia w jednym miejscu.
-Własne albumy i albumy z folderów.
-Znajduje zdjęcia bez daty lub z błędną datą i ją poprawia.
-Razem
-Największe pliki
-Każdy dzień z podglądem i dawniej i dziś ze wszystkich lat.
-Brak rozmiarów. Wczytaj bibliotekę ponownie, a pojawią się tutaj.
-Bez porad
-Na górze widzisz, co przeżyłeś tego dnia przed laty.
-Miejsce
-Udostępniaj aplikację z kartami i gotowymi reklamami i zbieraj XP oraz czas Premium.
-Udostępnianie i nagrody
-Porada: podsumowanie roku działa jak relacja, dotknij z prawej, aby przejść dalej.
-Porada: oryginały zostają w galerii, są ukryte tylko w Snap Chronik.
-Porada: kliknięcie otwiera plik w dużym widoku, prawy przycisk pokazuje go w folderze. Usunąć możesz go potem w Eksploratorze.
-Porada: pasek miesiąca przenosi od razu do tego miesiąca.
-Porada: punkt na mapie pokazuje wszystkie zdjęcia z tego miejsca.
-Porada: za pierwsze udostępnienie dostajesz 24 godziny Premium.
-Porada: tu najszybciej znajdziesz duże filmy, gdy brakuje miejsca.
-Porada: przytrzymaj zdjęcie, wybierz kilka i utwórz z nich album.
-Porada: idealne dla starego tabletu na ładowarce.
-Porada: w dużym widoku wystarczy dotknąć serca.
-Porada: tryb kompaktowy pokazuje dużo więcej. Oś czasu wyłączysz u góry.
-Porada: przesuń w górę, aby zobaczyć następne wspomnienie.
-Porada: idealne, gdy nie wiesz, od czego zacząć.
-Porada: popraw datę, aby zdjęcia były dobrze posortowane także w innych aplikacjach.
-Porada: dotknij karty „Tego dnia”, aby obejrzeć wszystkie zdjęcia z tamtych lat jako pokaz.
-Porada: dotknij dnia, aby zobaczyć tylko jego zdjęcia.
-Porada: dotknij pliku, aby go obejrzeć. Usunąć możesz go potem w galerii.
-Pokazuj porady podczas korzystania
-Porady będą znów pokazywane
-Pokaż porady ponownie
-Co potrafi Snap Chronik?
-Pokazuje losowe zdjęcie ze wszystkich twoich lat.
-Pokazuje, ile miejsca zajmują zdjęcia i filmy, oraz największe pliki.
-wypróbowane
-rok temu
-{0} lat temu
-Wypróbowano {0} z {1}
+Przywróć wszystko
+Zaznacz zdjęcia (prawy przycisk lub przytrzymaj) i wybierz „Usuń”. W dużym widoku użyj 🗑 u góry lub klawisza Delete.
+Przytrzymaj zdjęcia lub filmy, zaznacz je i dotknij „Usuń”. W dużym widoku użyj 🗑 u góry.
+Pliki na komputerze lub w wersji demo są tylko usuwane z Snap Chronik.
+Kosz jest pusty.
+Pliki trafiają do Kosza systemu Windows. Możesz je tam odzyskać, dopóki go nie opróżnisz.
+Usunięte zdjęcia i filmy trafiają najpierw do kosza i można je przywrócić.
+Usunięte pliki zostają tutaj, dopóki nie opróżnisz kosza. Pliki na komputerze lub w demo są wtedy tylko usuwane z Snap Chronik.
+Usunięte pliki zostają tutaj, dopóki nie opróżnisz kosza. Dopiero wtedy trafiają do Kosza systemu Windows.
+Usunięte pliki zostają tutaj, dopóki nie opróżnisz kosza. Dopiero wtedy są naprawdę usuwane z urządzenia.
+Usuwanie anulowane
+Kosz
+Opróżnij kosz
+Opróżnić kosz?
+Porada: kliknięcie otwiera plik w dużym widoku, prawy przycisk pokazuje go w folderze. Usuwasz przez 🗑 w dużym widoku lub klawisz Delete.
+Porada: pliki są naprawdę usuwane dopiero po opróżnieniu kosza.
+Porada: dotknij pliku i usuń go przez 🗑. Zostanie w koszu, dopóki go nie opróżnisz.
+Przywróć
+dziś
+{0} dni temu
+Nie udało się usunąć {0} plików
+{0} plików zostanie trwale usuniętych. Tego nie można cofnąć.
+Usunięto {0} z Snap Chronik, pliki na komputerze zostają
+Trwale usunięto: {0}
+Przeniesiono do kosza: {0}
+Przywrócono: {0}

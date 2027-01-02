@@ -1,51 +1,26 @@
-Toutes les photos géolocalisées sur la carte, noms de lieux même hors ligne.
-Toutes les photos et vidéos par jour, avec filtres photos, vidéos, portrait et paysage.
-Toutes les fonctions
-Toutes les fonctions avec astuces. Clique sur « Essayer » pour y aller directement.
-Toutes les fonctions avec astuces. Touche « Essayer » pour y aller directement.
-Toutes les années d'un coup d'œil avec barres par mois.
-Voir en diaporama
-Ce jour là, jours les plus actifs et ton année en story.
-Masquer des images de toutes les vues, protégées par code PIN.
-Vérifier les dates
-Ton appareil devient un cadre photo numérique avec horloge.
-Tes photos et vidéos en plein écran à faire défiler.
-Tes images préférées au même endroit.
-Tes albums et les albums de tes dossiers.
-Trouve les images sans date ou avec une date fausse et la corrige.
-Total
-Plus gros fichiers
-Chaque jour avec aperçu, plus avant et maintenant de toutes les années.
-Aucune taille disponible. Relis la bibliothèque et elles apparaîtront ici.
-Plus d'astuces
-En haut du fil apparaît ce que tu as vécu ce jour là il y a des années.
-Stockage
-Partage l'app avec des cartes et des pubs prêtes et gagne XP et essai Premium.
-Partage et récompenses
-Astuce : la rétrospective défile comme une story, touche à droite pour continuer.
-Astuce : les originaux restent dans la galerie, ils sont seulement masqués dans Snap Chronik.
-Astuce : un clic ouvre le fichier en grand, un clic droit l'affiche dans son dossier. Tu peux ensuite le supprimer dans l'Explorateur.
-Astuce : une barre de mois mène directement à ce mois dans le fil.
-Astuce : un point sur la carte affiche toutes les images de ce lieu.
-Astuce : ton premier partage t'offre 24 heures de Premium.
-Astuce : c'est ici que tu trouves le plus vite les grosses vidéos quand tu manques de place.
-Astuce : appui long sur une image, choisis en plusieurs et crée un album.
-Astuce : idéal pour une vieille tablette sur son chargeur.
-Astuce : en grand affichage, il suffit de toucher le cœur.
-Astuce : Compact affiche bien plus à la fois. La frise se désactive en haut.
-Astuce : glisse vers le haut pour le souvenir suivant.
-Astuce : parfait quand tu ne sais pas par où commencer.
-Astuce : corrige la date pour que les images soient bien triées dans d'autres apps aussi.
-Astuce : touche la carte « Ce jour là » pour voir toutes les images d'alors en diaporama.
-Astuce : touche un jour pour ne voir que ses images.
-Astuce : touche un fichier pour le voir. Tu peux ensuite le supprimer dans ta galerie.
-Afficher des astuces pendant l'utilisation
-Les astuces seront à nouveau affichées
-Réafficher les astuces
-Que sait faire Snap Chronik ?
-Affiche une image au hasard de toutes tes années.
-Montre la place prise par tes photos et vidéos, et les plus gros fichiers.
-essayé
-il y a 1 an
-il y a {0} ans
-{0} sur {1} essayées
+Tout restaurer
+Sélectionne des images (clic droit ou appui long) et choisis « Supprimer ». En grand, utilise 🗑 en haut ou la touche Suppr.
+Appuie longuement sur des images ou vidéos, sélectionne les et touche « Supprimer ». En grand, utilise 🗑 en haut.
+Les fichiers du PC ou de la démo sont seulement retirés de Snap Chronik.
+La corbeille est vide.
+Les fichiers vont dans la Corbeille de Windows. Tu peux encore les récupérer tant que tu ne la vides pas.
+Les images et vidéos supprimées vont d'abord dans la corbeille et peuvent être restaurées.
+Les fichiers supprimés restent ici jusqu'à ce que tu vides la corbeille. Ceux du PC ou de la démo sont seulement retirés de Snap Chronik.
+Les fichiers supprimés restent ici jusqu'à ce que tu vides la corbeille. Ce n'est qu'alors qu'ils vont dans la Corbeille de Windows.
+Les fichiers supprimés restent ici jusqu'à ce que tu vides la corbeille. Ce n'est qu'alors qu'ils sont vraiment effacés de ton appareil.
+Suppression annulée
+Corbeille
+Vider la corbeille
+Vider la corbeille ?
+Astuce : un clic ouvre le fichier en grand, un clic droit l'affiche dans son dossier. Pour supprimer, utilise 🗑 en grand ou la touche Suppr.
+Astuce : les fichiers ne sont vraiment supprimés que lorsque tu vides la corbeille.
+Astuce : touche un fichier et supprime le avec 🗑. Il reste dans la corbeille jusqu'à ce que tu la vides.
+Restaurer
+aujourd'hui
+il y a {0} jours
+{0} fichiers n'ont pas pu être supprimés
+{0} fichiers seront supprimés définitivement. C'est irréversible.
+{0} retirés de Snap Chronik, les fichiers du PC sont conservés
+{0} supprimés définitivement
+{0} déplacés dans la corbeille
+{0} restaurés

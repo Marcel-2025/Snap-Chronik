@@ -21,6 +21,6 @@ class GuideTest {
 
     @Test fun tippsUndFortschritt() {
         assertEquals("cal", Guide.tipFor("cal", emptySet())?.key); assertNull(Guide.tipFor("cal", setOf("tip_cal"))); assertNull(Guide.tipFor("social", emptySet()))
-        assertEquals(15, Guide.ENTRIES.size); assertEquals(3, Guide.tried(setOf("used_feed", "used_cal", "tip_map")))
+        assertEquals(16, Guide.ENTRIES.size); assertEquals(3, Guide.tried(setOf("used_feed", "used_cal", "tip_map")))
     }
 }

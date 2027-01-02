@@ -127,7 +127,7 @@
     canWrite: !!N,
   };
   // Restliche Desktop-Funktionen 1:1 durchreichen
-  if (N) for (const k of ['pickFolder', 'addLib', 'renameLib', 'changeLib', 'removeLib', 'scan', 'stop', 'showFile', 'openFile', 'openLink', 'repairList', 'repair', 'sortCopy', 'duplicates', 'phoneStart', 'phoneStop', 'storeState', 'storeBuy', 'storeTips', 'storeTip', 'storeReview', 'onProgress']) API[k] = N[k];
+  if (N) for (const k of ['pickFolder', 'addLib', 'renameLib', 'changeLib', 'removeLib', 'scan', 'stop', 'showFile', 'trashDelete', 'openFile', 'openLink', 'repairList', 'repair', 'sortCopy', 'duplicates', 'phoneStart', 'phoneStop', 'storeState', 'storeBuy', 'storeTips', 'storeTip', 'storeReview', 'onProgress']) API[k] = N[k];
   else { API.storeState = async () => ({ store: false, owned: [], products: [], ent: { premium: false, packs: ['free'] } }); API.storeTips = async () => ({ store: false, products: [] }); API.storeTip = async () => ({ ok: false }); API.storeReview = async () => ({ ok: false }); API.onProgress = () => {}; API.openLink = (u) => window.open(u, '_blank'); }
   window.SCApi = API;
 })();

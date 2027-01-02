@@ -13,7 +13,7 @@
   function go(target) {
     document.querySelectorAll('.guidemodal').forEach((x) => x.remove()); markUsed(target);
     const A2 = { share: () => window.SCShare && SCShare.openShare(), private: () => ACT.privopen && ACT.privopen(), quest: () => window.SCQuestUI && SCQuestUI.open(),
-      reels: () => ACT.reels && ACT.reels(), frame: () => ACT.frame && ACT.frame(), random: () => ACT.random && ACT.random(), storage: () => storage() };
+      reels: () => ACT.reels && ACT.reels(), frame: () => ACT.frame && ACT.frame(), random: () => ACT.random && ACT.random(), storage: () => storage(), trash: () => ACT.trash && ACT.trash() };
     if (A2[target]) A2[target](); else showView(target);
   }
 
@@ -81,7 +81,7 @@
         <div class="qcard"><small class="muted">🖼️ ${t('Fotos')}</small><b>${G.fmtSize(st.photos)} · ${nf(st.nPhotos)}</b></div><div class="qcard"><small class="muted">🎬 ${t('Videos')}</small><b>${G.fmtSize(st.videos)} · ${nf(st.nVideos)}</b></div></div>
       ${st.total ? `<h3>${t('Pro Jahr')}</h3>${(() => { const max = Math.max(1, ...st.byYear.map((x) => x[1])); return st.byYear.map(([y, b]) => `<div class="styr"><span>${esc(y)}</span><div class="qbar"><i style="width:${Math.round(b / max * 100)}%"></i></div><small>${G.fmtSize(b)}</small></div>`).join(''); })()}` : ''}
       <h3>${t('Größte Dateien')}</h3><div class="row" style="gap:6px"><span class="chip on" data-o="">${t('Alle')}</span><span class="chip" data-o="p">${t('Fotos')}</span><span class="chip" data-o="v">${t('Videos')}</span></div>
-      <div class="stlist"></div><p class="muted" style="font-size:12px">${t('Tipp: Ein Klick öffnet die Datei groß, ein Rechtsklick zeigt sie im Ordner. Löschen kannst du sie danach im Explorer.')}</p>`);
+      <div class="stlist"></div><p class="muted" style="font-size:12px">${t('Tipp: Ein Klick öffnet die Datei groß, ein Rechtsklick zeigt sie im Ordner. Löschen geht in der Großansicht über 🗑 oder die Entf Taste.')}</p>${window.SCTrash && SCTrash.count() ? `<button class="btn" data-act="trash" id="sttrash">🗑 ${t('Papierkorb')}: ${t('{0} Dateien', nf(SCTrash.count()))}</button>` : ''}`);
     m.classList.add('questmodal', 'storagemodal');
     const list = () => st.largest.filter((x) => only == null || (only === 'v') === (x.t === 'v'));
     const draw = () => {

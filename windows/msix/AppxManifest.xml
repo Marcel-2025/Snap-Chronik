@@ -3,7 +3,7 @@
          xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
          xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
          IgnorableNamespaces="uap rescap">
-  <Identity Name="FlondyDev.MemoChronik" Publisher="CN=AA8187E4-77C4-4C48-A130-3B0717F7179E" Version="1.5.0.0" ProcessorArchitecture="x64"/>
+  <Identity Name="FlondyDev.MemoChronik" Publisher="CN=AA8187E4-77C4-4C48-A130-3B0717F7179E" Version="1.6.0.0" ProcessorArchitecture="x64"/>
   <Properties>
     <DisplayName>Snap Chronik</DisplayName>
     <PublisherDisplayName>Flondy Dev.</PublisherDisplayName>

@@ -59,8 +59,8 @@ abstract class ViewerLayoutBase(private val profile: String) {
             // Bei einzeiligem Text mit Ellipsis meldet Compose hasVisualOverflow immer (Absatzbreite = maxWidth) → abgeschnitten heißt: mit „…“ gekürzt
             assertFalse("Date clipped in $profile/$lang", layouts.single().isLineEllipsized(0))
             val bounds = rule.onNodeWithTag("viewer_header").fetchSemanticsNode().boundsInRoot
-            val descriptions = if (lang == "de") listOf("Zurück", "Info", "Teilen", "Diashow starten", "Stummschalten", "Sticker ein-/ausblenden", "Lautstärke")
-                else listOf("Back", "Info", "Share", "Start slideshow", "Mute", "Show or hide stickers", "Volume")
+            val descriptions = if (lang == "de") listOf("Zurück", "Info", "Teilen", "Diashow starten", "Stummschalten", "Sticker ein-/ausblenden", "Lautstärke", "Löschen")
+                else listOf("Back", "Info", "Share", "Start slideshow", "Mute", "Show or hide stickers", "Volume", "Delete")
             descriptions.forEach { description ->
                 val node = rule.onNodeWithContentDescription(description).assertIsDisplayed().fetchSemanticsNode()
                 val b = node.boundsInRoot

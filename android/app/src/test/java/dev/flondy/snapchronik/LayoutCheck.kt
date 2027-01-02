@@ -143,6 +143,10 @@ abstract class LayoutCheckBase(private val device: String, private val l: Int, p
         rule.runOnIdle { vm.storageOpen = false }
         s("teilen_hinweis") { vm.shareHint = true }
         rule.runOnIdle { vm.shareHint = false }
+        // 1.6.0: Papierkorb und Sicherheitsabfrage
+        s("papierkorb") { vm.moveToTrash(vm.list.take(6)); vm.openTrash() }
+        s("papierkorb_leeren") { vm.trashAsk = "all" }
+        rule.runOnIdle { vm.trashAsk = null; vm.trashOpen = false; vm.restoreAllTrash() }
         for (lg in listOf("en", "es", "fr", "it", "nl", "pl", "pt")) {
             s("${lg}_fotos") { vm.setLanguage(lg); vm.view = View.FEED }
             s("${lg}_einstellungen") { vm.view = View.SETTINGS }

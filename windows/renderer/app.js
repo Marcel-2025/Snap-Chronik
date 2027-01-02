@@ -115,6 +115,7 @@ function buildChrome() {
   h += `<button class="tool" data-act="reels">${svg('play')}<span>${t('Snap-Feed')}</span></button>`;
   h += `<button class="tool" data-act="slideshow">${svg('play')}<span>${t('Diashow starten')}</span></button><button class="tool" data-act="random">${svg('shuffle')}<span>${t('Zufällige Erinnerung')}</span></button><button class="tool" data-act="frame">${svg('frame')}<span>${t('Bilderrahmen')}</span>${premium() ? '' : '<i class="pro">PRO</i>'}</button>`;
   if (A.mode === 'native') h += `<button class="tool" data-act="privopen"><span class="pvico">🔒</span><span>${t('Privater Bereich')}</span></button>`;
+  { const n = window.SCTrash ? SCTrash.count() : 0; h += `<button class="tool" data-act="trash"><span class="pvico">🗑</span><span>${t('Papierkorb')}</span>${n ? `<i class="pro">${nf(n)}</i>` : ''}</button>`; }
   if (A.mode === 'native') h += `<button class="tool" data-act="storage"><span class="pvico">💾</span><span>${t('Speicherplatz')}</span></button><button class="tool" data-act="guide"><span class="pvico">💡</span><span>${t('Was kann Snap Chronik?')}</span></button>`;
   if (A.mode === 'native') h += `<button class="tool" data-act="phone">${svg('phone')}<span>${t('Aufs Handy')}</span>${premium() ? '' : '<i class="pro">PRO</i>'}</button><button class="tool" data-act="rescan">${svg('refresh')}<span>${t('Neu einlesen')}</span></button>`;
   $('#nav').innerHTML = h;
@@ -151,7 +152,7 @@ async function openLib(id) {
   S.lib = id; S.index = await A.index(id);
   if (!S.index || !S.index.items) S.index = { items: [], snap: null };
   for (const it of S.index.items) { it.day = it.day || it.d.slice(0, 10); it.dt = new Date(it.d.replace(' ', 'T')); }
-  S.hidden = ((S.settings.hiddenFolders || {})[id] || []).slice(); S.priv = new Set(id === A.DEMO_ID ? [] : (S.settings.privItems || {})[id] || []); S.filt.folder = null; S.fopen = new Set(); splitHidden();
+  S.hidden = ((S.settings.hiddenFolders || {})[id] || []).slice(); S.priv = new Set(id === A.DEMO_ID ? [] : (S.settings.privItems || {})[id] || []); S.trash = new Map(id === A.DEMO_ID ? [] : Object.entries((S.settings.trashItems || {})[id] || {})); S.filt.folder = null; S.fopen = new Set(); splitHidden();
   S.favs = new Set((await A.favs(id)) || []);
   S.ratio = {}; try { S.ratio = (await A.ratios(id)) || {}; } catch { /* lernt beim Laden */ }
   for (const it of S.index._all) it.fav = S.favs.has(it.id);
@@ -262,7 +263,8 @@ function splitHidden() {
   const all = S.index._all || S.index.items; S.index._all = all;
   // 1.4.4: privater Bereich – nur in Snap Chronik ausgeblendet, die Datei bleibt unverändert im Ordner
   const pv = S.priv && S.priv.size ? S.priv : null;
-  S.index.items = S.hidden.length || pv ? all.filter((m) => !(pv && pv.has(m.id)) && !C.isHidden(m.rel, S.hidden)) : all;
+  const tr = S.trash && S.trash.size ? S.trash : null;   // 1.6.0: Papierkorb
+  S.index.items = S.hidden.length || pv || tr ? all.filter((m) => !(pv && pv.has(m.id)) && !(tr && tr.has(m.id)) && !C.isHidden(m.rel, S.hidden)) : all;
 }
 function saveHidden() {
   const hf = { ...(S.settings.hiddenFolders || {}) }; hf[S.lib] = S.hidden.slice(); setSetting({ hiddenFolders: hf });
@@ -427,6 +429,7 @@ function showLb() {
   // 1.4.3: private Einträge: kein Favorit, dafür „Zurück auf den PC“ und „Endgültig löschen“; sonst Schloss zum Verschieben
   const priv = isPrivItem(m); const canPriv = !priv && A.mode === 'native' && S.lib !== A.DEMO_ID && window.SCPrivate;
   $('#lbtop').innerHTML = `<button class="ib" data-act="lbclose" title="Esc">${svg('close')}</button><div class="d">${fmtDay(m.day)} <small>${fmtTime(m)} · ${lb.i + 1} / ${nf(lb.list.length)}</small></div><div class="sp"></div>
+    ${window.SCTrash && !m.vault ? (SCTrash.isTrash(m) ? `<button class="ib" data-act="lbuntrash" title="${t('Wiederherstellen')}">↩</button>` : `<button class="ib" data-act="lbtrash" title="${t('Löschen')} (Entf)">🗑</button>`) : ''}
     ${priv ? `<button class="ib" data-act="lbrestore" title="${t('Wieder in Fotos zeigen')}">🔓</button>`
       : `<button class="ib ${m.fav ? 'on' : ''}" data-act="fav" title="F">${svg('heart')}</button>${canPriv ? `<button class="ib" data-act="lbprivate" title="${t('In den privaten Bereich')}">🔒</button>` : ''}`}${m.o ? `<button class="ib ${S.settings.overlays !== false ? 'on' : ''}" data-act="ovtoggle" title="S">${svg('sticker')}</button>` : ''}
     ${m.t === 'v' && S.lib !== A.DEMO_ID ? `<button class="ib ${S.settings.muted ? 'on' : ''}" data-act="mute" title="M – ${t('Ton an/aus')}">${svg(S.settings.muted ? 'mute' : 'vol')}</button><input class="vol" id="lbvol" type="range" min="0" max="100" value="${Math.round((S.settings.volume ?? 1) * 100)}" title="${t('Lautstärke')}">` : ''}
@@ -1092,6 +1095,7 @@ function renderSelBar() {
     ${S.filt.ualbum && S.view === 'feed' ? `<button class="btn" data-act="selremove">− <span>${t('Aus Album entfernen')}</span></button>` : ''}
     <button class="btn" data-act="selshow">${svg('play')}<span>${t('Diashow')}</span></button>
     ${A.mode === 'native' && S.lib !== A.DEMO_ID && window.SCPrivate ? `<button class="btn" data-act="selprivate">🔒 <span>${t('Privat')}</span></button>` : ''}
+    ${window.SCTrash ? `<button class="btn" data-act="seltrash" title="Entf">🗑 <span>${t('Löschen')}</span></button>` : ''}
     ${A.mode === 'native' && S.lib !== A.DEMO_ID && n === 1 ? `<button class="btn" data-act="selfolder">${svg('folder')}<span>${t('Im Ordner zeigen')}</span></button>` : ''}`;
   bar.classList.add('on');
 }

@@ -19,6 +19,7 @@ object Guide {
         Entry("albums", "🖼️", "Alben", "Eigene Alben und Alben aus deinen Ordnern.", "Tipp: Halte ein Bild gedrückt, wähle mehrere aus und lege daraus ein Album an.", "albums"),
         Entry("check", "🔎", "Datum prüfen", "Findet Bilder ohne Datum oder mit falschem Datum und repariert es.", "Tipp: Repariere das Datum, damit die Bilder auch in anderen Apps richtig sortiert sind.", "check"),
         Entry("storage", "💾", "Speicherplatz", "Zeigt, wie viel Platz deine Fotos und Videos belegen, und die größten Dateien.", "Tipp: Große Videos findest du hier am schnellsten, wenn du Platz brauchst.", "storage"),
+        Entry("trash", "🗑️", "Papierkorb", "Gelöschte Bilder und Videos landen erst im Papierkorb und lassen sich wiederherstellen.", "Tipp: Erst wenn du den Papierkorb leerst, werden die Dateien wirklich gelöscht.", "trash"),
         Entry("private", "🔒", "Privater Bereich", "Bilder aus allen Ansichten ausblenden, geschützt mit PIN.", "Tipp: Die Originale bleiben in der Galerie, sie werden nur in Snap Chronik ausgeblendet.", "private"),
         Entry("reels", "▶️", "Snap-Feed", "Deine Fotos und Videos im Vollbild zum Durchwischen.", "Tipp: Nach oben wischen zeigt die nächste Erinnerung.", "reels"),
         Entry("frame", "🖼️", "Bilderrahmen", "Dein Gerät wird zum digitalen Bilderrahmen mit Uhr.", "Tipp: Ideal für ein altes Tablet am Ladekabel.", "frame"),

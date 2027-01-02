@@ -54,6 +54,7 @@ import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.LockOpen
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Restore
 import androidx.compose.material.icons.filled.EmojiEmotions
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -181,6 +182,7 @@ internal fun ViewerHeader(vm: MainViewModel, m: MItem, position: Int, count: Int
                 val favorite = m.id in vm.favs
                 if (!priv) IB(if (favorite) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder, on = favorite,
                     label = tr(if (favorite) "Aus Favoriten entfernen" else "Zu Favoriten hinzufügen")) { vm.toggleFav(m) }
+                if (compact) TrashButton(vm, m)
                 if (!compact) ViewerActions(vm, m, compact = false)
                 IB(Icons.Filled.Info, on = vm.viewerInfo, label = tr("Info"), onClick = toggleInfo)
             }
@@ -201,10 +203,18 @@ private fun RowScope.ViewerActions(vm: MainViewModel, m: MItem, compact: Boolean
     // 1.4.4: Privater Bereich – hinein (Schloss) bzw. wieder in Fotos zeigen. Die Datei bleibt immer in der Galerie, nichts wird gelöscht.
     if (m.demo < 0 && !priv && !m.uri.startsWith("http")) IB(Icons.Filled.Lock, label = tr("In den privaten Bereich")) { vm.privateAsk = listOf(m) }
     if (priv) IB(Icons.Filled.LockOpen, label = tr("Wieder in Fotos zeigen")) { vm.privateRestore(m) }
+    // 1.6.0: Papierkorb (auf kleinen Handys oben neben dem Herz)
+    if (!compact) TrashButton(vm, m)
     if (m.video) IB(if (vm.muted || vm.volume == 0) Icons.AutoMirrored.Filled.VolumeOff else Icons.AutoMirrored.Filled.VolumeUp,
         on = !vm.muted, label = tr(if (vm.muted) "Ton einschalten" else "Stummschalten")) { vm.chooseMuted(!vm.muted) }
     if (m.video && !vm.muted) androidx.compose.material3.Slider(vm.volume / 100f, { vm.chooseVolume((it * 100).toInt()) },
         (if (compact) Modifier.weight(1f) else Modifier.width(96.dp)).padding(horizontal = 12.dp).semantics { contentDescription = tr("Lautstärke") })
+}
+
+@Composable
+private fun TrashButton(vm: MainViewModel, m: MItem) {
+    if (m.id in vm.trash) IB(Icons.Filled.Restore, label = tr("Wiederherstellen")) { vm.restoreFromTrash(listOf(m)); vm.viewer = null }
+    else if (!dev.flondy.snapchronik.core.Vault.isPrivate(m)) IB(Icons.Filled.Delete, label = tr("Löschen")) { vm.moveToTrash(listOf(m)) }
 }
 
 @Composable

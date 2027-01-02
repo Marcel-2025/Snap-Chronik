@@ -35,6 +35,11 @@ class Repo(private val ctx: Context) {
     /** 1.4.4: privater Bereich – nur in Snap Chronik ausgeblendete Dateien (die Originale bleiben in der Galerie). */
     fun hidden(id: String): Set<String> = prefs.getStringSet("hidden_$id", emptySet())!!.toSet()
     fun setHidden(id: String, s: Set<String>) = prefs.edit().putStringSet("hidden_$id", s).apply()
+    /** 1.6.0: Papierkorb je Bibliothek: Kennung -> Zeitpunkt des Löschens (ms). removed = endgültig entfernt (PC Bibliotheken). */
+    fun trash(id: String): Map<String, Long> = runCatching { val o = org.json.JSONObject(prefs.getString("trash_$id", "{}")!!); o.keys().asSequence().associateWith { o.getLong(it) } }.getOrDefault(emptyMap())
+    fun setTrash(id: String, m: Map<String, Long>) = prefs.edit().putString("trash_$id", org.json.JSONObject(m as Map<*, *>).toString()).apply()
+    fun removed(id: String): Set<String> = prefs.getStringSet("removed_$id", emptySet())!!.toSet()
+    fun setRemoved(id: String, s: Set<String>) = prefs.edit().putStringSet("removed_$id", s).apply()
     fun excludedFolders(id: String): Set<String> = prefs.getStringSet("excludedFolders_$id", emptySet())!!.toSet()
     fun setExcludedFolders(id: String, paths: Set<String>) =
         prefs.edit().putStringSet("excludedFolders_$id", paths.toSet()).apply()

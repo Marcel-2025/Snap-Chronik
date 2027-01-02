@@ -1,51 +1,26 @@
-Tutte le foto con posizione sulla mappa, nomi dei luoghi anche offline.
-Tutte le foto e i video per giorno, con filtri per foto, video, verticale e orizzontale.
-Tutte le funzioni
-Tutte le funzioni con trucchi e consigli. Clicca su «Prova» per andarci subito.
-Tutte le funzioni con trucchi e consigli. Tocca «Prova» per andarci subito.
-Tutti gli anni a colpo d'occhio con barre mensili.
-Guarda come presentazione
-In questo giorno, giorni più attivi e il tuo anno come storia.
-Nascondi immagini da tutte le viste, protette da PIN.
-Controlla date
-Il tuo dispositivo diventa una cornice digitale con orologio.
-Le tue foto e i tuoi video a schermo intero da scorrere.
-Le tue immagini preferite in un unico posto.
-Album tuoi e album dalle tue cartelle.
-Trova immagini senza data o con data errata e la corregge.
-Totale
-File più grandi
-Ogni giorno con anteprima, più allora e oggi da tutti gli anni.
-Nessuna dimensione disponibile. Rileggi la libreria e appariranno qui.
-Niente più consigli
-In cima al feed vedi cosa hai vissuto in questo giorno anni fa.
-Spazio
-Condividi l'app con schede e pubblicità pronte e raccogli XP e prova Premium.
-Condivisione e ricompense
-Consiglio: il riepilogo dell'anno scorre come una storia, tocca a destra per andare avanti.
-Consiglio: gli originali restano nella galleria, sono solo nascosti in Snap Chronik.
-Consiglio: un clic apre il file in grande, il clic destro lo mostra nella cartella. Poi puoi eliminarlo in Esplora file.
-Consiglio: una barra del mese salta subito a quel mese nel feed.
-Consiglio: un punto sulla mappa mostra tutte le immagini di quel luogo.
-Consiglio: la prima condivisione ti regala 24 ore di Premium.
-Consiglio: qui trovi più in fretta i video grandi quando ti serve spazio.
-Consiglio: tieni premuta un'immagine, scegline altre e crea un album.
-Consiglio: ideale per un vecchio tablet in carica.
-Consiglio: nella vista grande basta toccare il cuore.
-Consiglio: con Compatto vedi molto di più. La cronologia si disattiva in alto.
-Consiglio: scorri verso l'alto per il ricordo successivo.
-Consiglio: perfetto quando non sai da dove iniziare.
-Consiglio: correggi la data così le immagini sono ordinate bene anche in altre app.
-Consiglio: tocca la scheda «In questo giorno» per vedere tutte le immagini di allora come presentazione.
-Consiglio: tocca un giorno per vedere solo le sue immagini.
-Consiglio: tocca un file per vederlo. Poi puoi eliminarlo nella galleria.
-Mostra consigli durante l'uso
-I consigli verranno mostrati di nuovo
-Mostra di nuovo i consigli
-Cosa sa fare Snap Chronik?
-Ti mostra un'immagine casuale di tutti i tuoi anni.
-Mostra quanto spazio occupano foto e video, e i file più grandi.
-provato
-1 anno fa
-{0} anni fa
-{0} di {1} provate
+Ripristina tutto
+Seleziona le immagini (clic destro o tieni premuto) e scegli «Elimina». Nella vista grande usa 🗑 in alto o il tasto Canc.
+Tieni premute immagini o video, selezionali e tocca «Elimina». Nella vista grande usa 🗑 in alto.
+I file sul PC o nella demo vengono solo rimossi da Snap Chronik.
+Il cestino è vuoto.
+I file finiscono nel Cestino di Windows. Lì puoi ancora recuperarli finché non lo svuoti.
+Immagini e video eliminati finiscono prima nel cestino e si possono ripristinare.
+I file eliminati restano qui finché non svuoti il cestino. Quelli sul PC o nella demo vengono solo rimossi da Snap Chronik.
+I file eliminati restano qui finché non svuoti il cestino. Solo allora finiscono nel Cestino di Windows.
+I file eliminati restano qui finché non svuoti il cestino. Solo allora vengono davvero cancellati dal dispositivo.
+Eliminazione annullata
+Cestino
+Svuota cestino
+Svuotare il cestino?
+Consiglio: un clic apre il file in grande, il clic destro lo mostra nella cartella. Per eliminare usa 🗑 nella vista grande o il tasto Canc.
+Consiglio: i file vengono davvero eliminati solo quando svuoti il cestino.
+Consiglio: tocca un file ed eliminalo con 🗑. Resta nel cestino finché non lo svuoti.
+Ripristina
+oggi
+{0} giorni fa
+Impossibile eliminare {0} file
+{0} file verranno eliminati definitivamente. Non si può annullare.
+{0} rimossi da Snap Chronik, i file sul PC restano
+{0} eliminati definitivamente
+{0} spostati nel cestino
+{0} ripristinati

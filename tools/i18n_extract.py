@@ -63,7 +63,7 @@ body = i18n_js[i18n_js.index('const EN = {') + len('const EN = {'): i18n_js.inde
 for de, en in re.findall(r"""('(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*")\s*:\s*('(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*")""", body):
     add(json.loads('"' + de[1:-1].replace('"', '\\"').replace("\\'", "'") + '"'), json.loads('"' + en[1:-1].replace('"', '\\"').replace("\\'", "'") + '"'))
 win_en = {k: v for k, v in keys.items()}
-for f in [os.path.join(w, 'app.js'), os.path.join(w, 'lib/vplayer.js'), os.path.join(w, 'share.js'), os.path.join(w, 'private.js'), os.path.join(w, 'moreapps.js'), os.path.join(w, 'quest.js'), os.path.join(w, 'guide_ui.js')]:
+for f in [os.path.join(w, 'app.js'), os.path.join(w, 'lib/vplayer.js'), os.path.join(w, 'share.js'), os.path.join(w, 'private.js'), os.path.join(w, 'moreapps.js'), os.path.join(w, 'quest.js'), os.path.join(w, 'guide_ui.js'), os.path.join(w, 'trash.js')]:
     s = open(f, encoding='utf-8').read()
     for name, args in find_calls(s, ('L', 'tx')):
         if len(args) >= 2 and args[0] is not None and args[1] is not None: add(args[0], args[1])

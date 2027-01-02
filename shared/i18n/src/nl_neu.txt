@@ -1,51 +1,26 @@
-Alle foto's met locatie op de kaart, plaatsnamen ook offline.
-Alle foto's en video's per dag, met filters voor foto's, video's, staand en liggend.
-Alle functies
-Alle functies met tips en trucs. Klik op „Uitproberen“ om er direct heen te gaan.
-Alle functies met tips en trucs. Tik op „Uitproberen“ om er direct heen te gaan.
-Alle jaren in één oogopslag met maandbalken.
-Als diavoorstelling bekijken
-Op deze dag, drukste dagen en je jaaroverzicht als story.
-Verberg afbeeldingen in alle weergaven, beveiligd met pincode.
-Datums controleren
-Je apparaat wordt een digitale fotolijst met klok.
-Je foto's en video's schermvullend om door te vegen.
-Je favoriete afbeeldingen op één plek.
-Eigen albums en albums uit je mappen.
-Vindt afbeeldingen zonder of met een verkeerde datum en herstelt die.
-Totaal
-Grootste bestanden
-Elke dag met voorbeeld, plus toen en nu uit alle jaren.
-Geen groottes beschikbaar. Lees de bibliotheek opnieuw in, dan verschijnen ze hier.
-Geen tips meer
-Boven in de feed zie je wat je op deze dag jaren geleden beleefde.
-Opslagruimte
-Deel de app met kaarten en kant en klare reclame en verzamel XP en Premium proeftijd.
-Delen en beloningen
-Tip: Het jaaroverzicht loopt als een story, tik rechts om verder te gaan.
-Tip: De originelen blijven in je galerij, ze worden alleen in Snap Chronik verborgen.
-Tip: Een klik opent het bestand groot, rechtsklik toont het in de map. Verwijderen kan daarna in Verkenner.
-Tip: Een maandbalk springt direct naar die maand in de feed.
-Tip: Een punt op de kaart toont alle afbeeldingen van die plek.
-Tip: Je eerste keer delen geeft 24 uur Premium.
-Tip: Hier vind je grote video's het snelst als je ruimte nodig hebt.
-Tip: Houd een afbeelding ingedrukt, kies er meer en maak er een album van.
-Tip: Ideaal voor een oude tablet aan de lader.
-Tip: In de grote weergave tik je gewoon op het hartje.
-Tip: Met Compact zie je veel meer tegelijk. De tijdlijn zet je bovenaan uit.
-Tip: Veeg omhoog voor de volgende herinnering.
-Tip: Perfect als je niet weet waar je moet beginnen.
-Tip: Herstel de datum, zodat de afbeeldingen ook in andere apps goed staan.
-Tip: Tik op de kaart „Op deze dag“ om alle afbeeldingen van toen als diavoorstelling te zien.
-Tip: Tik op een dag om alleen de afbeeldingen van die dag te zien.
-Tip: Tik op een bestand om het te bekijken. Verwijderen kan daarna in je galerij.
-Tips tonen tijdens gebruik
-Tips worden weer getoond
-Tips opnieuw tonen
-Wat kan Snap Chronik?
-Toont een willekeurige afbeelding uit al je jaren.
-Toont hoeveel ruimte je foto's en video's innemen, en de grootste bestanden.
-uitgeprobeerd
-1 jaar geleden
-{0} jaar geleden
-{0} van {1} uitgeprobeerd
+Alles terugzetten
+Selecteer afbeeldingen (rechtsklik of ingedrukt houden) en kies „Verwijderen“. In de grote weergave via 🗑 bovenaan of de Del toets.
+Houd afbeeldingen of video's ingedrukt, selecteer ze en tik op „Verwijderen“. In de grote weergave via 🗑 bovenaan.
+Bestanden op de pc of in de demo worden alleen uit Snap Chronik verwijderd.
+De prullenbak is leeg.
+De bestanden gaan naar de Windows prullenbak. Daar kun je ze terughalen tot je die leegmaakt.
+Verwijderde afbeeldingen en video's komen eerst in de prullenbak en zijn terug te zetten.
+Verwijderde bestanden blijven hier tot je de prullenbak leegmaakt. Bestanden op de pc of in de demo worden dan alleen uit Snap Chronik verwijderd.
+Verwijderde bestanden blijven hier tot je de prullenbak leegmaakt. Pas dan gaan ze naar de Windows prullenbak.
+Verwijderde bestanden blijven hier tot je de prullenbak leegmaakt. Pas dan worden ze echt van je apparaat verwijderd.
+Verwijderen geannuleerd
+Prullenbak
+Prullenbak leegmaken
+Prullenbak leegmaken?
+Tip: Een klik opent het bestand groot, rechtsklik toont het in de map. Verwijderen via 🗑 in de grote weergave of de Del toets.
+Tip: Pas als je de prullenbak leegmaakt, worden de bestanden echt verwijderd.
+Tip: Tik op een bestand en verwijder het met 🗑. Het blijft in de prullenbak tot je die leegmaakt.
+Terugzetten
+vandaag
+{0} dagen geleden
+{0} bestanden konden niet worden verwijderd
+{0} bestanden worden definitief verwijderd. Dit kan niet ongedaan worden gemaakt.
+{0} uit Snap Chronik verwijderd, de bestanden op de pc blijven bewaard
+{0} definitief verwijderd
+{0} naar de prullenbak verplaatst
+{0} teruggezet

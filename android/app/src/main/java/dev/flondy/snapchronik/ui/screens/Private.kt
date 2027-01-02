@@ -79,6 +79,7 @@ fun PrivateScreen(vm: MainViewModel) {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 val chosen = { vm.privateItems.filter { it.id in vm.privSel } }
                 TextButton({ vm.privateRestore(chosen()) }, Modifier.testTag("private_sel_restore")) { Text("🔓 " + tr("Wieder in Fotos zeigen"), color = p.fg) }
+                TextButton({ vm.moveToTrash(chosen()); vm.privSel = emptySet() }, Modifier.testTag("private_sel_trash")) { Text("🗑 " + tr("Löschen"), color = p.fg) }
             }
         }
         if (vm.privateItems.isEmpty()) Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(p.panel).border(1.dp, p.line, RoundedCornerShape(14.dp)).padding(16.dp)) {

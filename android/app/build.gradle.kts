@@ -16,8 +16,8 @@ android {
         applicationId = "dev.flondy.snap"
         minSdk = 26
         targetSdk = 36
-        versionCode = 16
-        versionName = "1.5.0"
+        versionCode = 17
+        versionName = "1.6.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -118,6 +118,7 @@ tasks.withType<Test>().configureEach {
         filter.includeTestsMatching("*DrawerTest")
         filter.includeTestsMatching("*PrivateTest")
         filter.includeTestsMatching("*QuestTest")
+        filter.includeTestsMatching("*TrashTest")
         filter.includeTestsMatching("*GuideTest")
         val only = (project.findProperty("layoutOnly") as String?)?.split(',')?.filter { it.isNotBlank() }
         if (only.isNullOrEmpty()) filter.includeTestsMatching("*LayoutCheck*") else only.forEach { filter.includeTestsMatching("*LayoutCheck*$it*") }

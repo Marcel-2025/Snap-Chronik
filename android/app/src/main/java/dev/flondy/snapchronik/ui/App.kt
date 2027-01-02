@@ -58,6 +58,7 @@ import androidx.compose.material.icons.filled.Folder
 import androidx.compose.material.icons.filled.FactCheck
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.MoreHoriz
@@ -255,6 +256,9 @@ fun App(vm: MainViewModel, bs: BillingState, actions: Actions) {
                 if (vm.moreAppsOpen) dev.flondy.snapchronik.ui.screens.MoreAppsScreen(vm)
                 if (vm.guideOpen) dev.flondy.snapchronik.ui.screens.GuideScreen(vm)
                 if (vm.storageOpen) dev.flondy.snapchronik.ui.screens.StorageScreen(vm)
+                if (vm.trashOpen) dev.flondy.snapchronik.ui.screens.TrashScreen(vm)
+                dev.flondy.snapchronik.ui.screens.TrashAskDialog(vm)
+                dev.flondy.snapchronik.ui.screens.GalleryDeleteLauncher(vm)
                 vm.viewer?.let { (l, i) -> androidx.compose.runtime.key(l) { Viewer(vm, l, i) } }
                 dev.flondy.snapchronik.ui.screens.PrivateAskDialog(vm)
                 vm.reels?.let { (l, s) -> androidx.compose.runtime.key(l) { dev.flondy.snapchronik.ui.screens.Reels(vm, l, s) } }
@@ -383,15 +387,16 @@ private fun SelectionBar(vm: MainViewModel, wide: Boolean) {
             if (vm.filter.ualbum != null) SelAction(Icons.Filled.Close, tr("Aus Album entfernen")) { vm.removeSelectedFromAlbum() }
             SelAction(Icons.Filled.Share, tr("Teilen")) { act.shareMany(vm.selectedItems()); vm.clearSel() }
             SelAction(Icons.Filled.Lock, tr("Privat")) { vm.privateAsk = vm.selectedItems().filter { it.demo < 0 && !it.uri.startsWith("http") }.ifEmpty { null } ?: run { vm.toast = tr("Nur eigene Dateien auf diesem Gerät"); null } }
+            SelAction(Icons.Filled.Delete, tr("Löschen"), Modifier.testTag("sel_trash")) { vm.moveSelectedToTrash() }
             if (vm.selected.size == 1) SelAction(Icons.Filled.OpenInFull, tr("Öffnen")) { val l = vm.list; val i = l.indexOfFirst { it.id in vm.selected }; vm.clearSel(); if (i >= 0) vm.viewer = l to i }
         }
     }
 }
 
 @Composable
-private fun SelAction(icon: ImageVector, label: String, onClick: () -> Unit) {
+private fun SelAction(icon: ImageVector, label: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
     val p = LocalPal.current
-    Row(Modifier.clip(RoundedCornerShape(18.dp)).background(p.panel).border(1.dp, p.line, RoundedCornerShape(18.dp)).clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(modifier.clip(RoundedCornerShape(18.dp)).background(p.panel).border(1.dp, p.line, RoundedCornerShape(18.dp)).clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
         Icon(icon, null, tint = p.acc, modifier = Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(label, color = p.fg, fontSize = 13.sp, maxLines = 1)
     }
 }
@@ -572,6 +577,7 @@ private fun NavDrawer(vm: MainViewModel) {
             tool(Icons.Filled.PhotoLibrary, tr("Meine Screenshots & Aufnahmen") + if (vm.newShots > 0) "  · ${vm.newShots}" else "") { vm.shotsOpen = true }
             tool(Icons.Filled.Lock, tr("Privater Bereich")) { LocalActionsHolder.act?.openPrivate() }
             tool(Icons.Filled.Storage, tr("Speicherplatz")) { vm.storageOpen = true }
+            tool(Icons.Filled.Delete, tr("Papierkorb") + if (vm.trashCount > 0) "  · ${vm.trashCount}" else "") { vm.openTrash() }
             HorizontalDivider(color = p.line, modifier = Modifier.padding(vertical = 8.dp))
             tool(Icons.Filled.Lightbulb, tr("Was kann Snap Chronik?")) { vm.guideOpen = true }
             tool(Icons.Filled.Email, tr("Feedback & Ideen")) { vm.feedbackAsk = true }

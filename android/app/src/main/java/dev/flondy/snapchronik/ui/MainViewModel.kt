@@ -48,13 +48,14 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     private var rawIndex by mutableStateOf<LibIndex?>(null)
     /** 1.4.4: privater Bereich – Kennungen der nur in Snap Chronik ausgeblendeten Dateien (bleiben in der Galerie). */
     var hidden by mutableStateOf<Set<String>>(emptySet()); private set
-    private var hidCache: Triple<Any?, Set<String>, LibIndex?>? = null
+    private var hidCache: Triple<Any?, Any, LibIndex?>? = null
     var index: LibIndex?
         get() {
-            val r = rawIndex; val h = hidden
-            if (r == null || h.isEmpty()) return r
-            hidCache?.let { if (it.first === r && it.second == h) return it.third }
-            val v = r.copy(items = r.items.filter { it.id !in h }); hidCache = Triple(r, h, v); return v
+            val r = rawIndex; val h = hidden; val t = trash; val rm = removed
+            if (r == null || (h.isEmpty() && t.isEmpty() && rm.isEmpty())) return r
+            val key = Triple(h, t.keys, rm)
+            hidCache?.let { if (it.first === r && it.second == key) return it.third }
+            val v = r.copy(items = r.items.filter { it.id !in h && it.id !in t && it.id !in rm }); hidCache = Triple(r, key, v); return v
         }
         private set(v) { rawIndex = v }
     var excludedFolders by mutableStateOf<Set<String>>(emptySet()); private set
@@ -170,10 +171,98 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun privateRestore(m: MItem) = privateRestore(listOf(m))
     fun choosePrivateLock(v: Boolean) { privateLock = v; repo.setBool("privateLock", v) }
     fun reloadPrivate() { val app = getApplication<Application>(); viewModelScope.launch {
-        val h = hidden; val mine = (rawIndex?.items ?: emptyList()).filter { it.id in h }.sortedByDescending { it.d }
+        val h = hidden; val t = trash; val mine = (rawIndex?.items ?: emptyList()).filter { it.id in h && it.id !in t }.sortedByDescending { it.d }
         val legacy = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { dev.flondy.snapchronik.core.Vault.list(app).map { dev.flondy.snapchronik.core.Vault.toItem(app, it) } }
         privateItems = mine + legacy
     } }
+    // ---------------- 1.6.0: Papierkorb ----------------
+    /** Gelöschte Dateien: erst nur ausgeblendet (Kennung -> Zeitpunkt), endgültig gelöscht erst beim Leeren. */
+    var trash by mutableStateOf<Map<String, Long>>(emptyMap()); private set
+    /** Endgültig aus Snap Chronik entfernt, die Datei selbst liegt noch dort (PC Bibliotheken, fehlgeschlagenes Löschen). */
+    var removed by mutableStateOf<Set<String>>(emptySet()); private set
+    var trashOpen by mutableStateOf(false)
+    var trashSel by mutableStateOf<Set<String>>(emptySet())
+    /** Bestätigung: "sel" = Auswahl endgültig löschen, "all" = Papierkorb leeren */
+    var trashAsk by mutableStateOf<String?>(null)
+    var trashBusy by mutableStateOf(false); private set
+    /** Android 11+: Galerie Dateien löscht das System erst nach Bestätigung. */
+    var galleryDelete by mutableStateOf<android.content.IntentSender?>(null); private set
+    private var galleryPending: List<MItem> = emptyList()
+    val trashItems: List<MItem> get() { val t = trash; if (t.isEmpty()) return emptyList(); return (rawIndex?.items ?: emptyList()).filter { it.id in t }.sortedByDescending { t[it.id] ?: 0L } }
+    val trashCount: Int get() = trashItems.size
+    val trashCanDelete: Boolean get() = libraries.firstOrNull { it.id == libId }?.kind.let { it == "gallery" || it == "folder" }
+    fun trashDays(m: MItem): Int = ((System.currentTimeMillis() - (trash[m.id] ?: System.currentTimeMillis())) / 86_400_000L).toInt().coerceAtLeast(0)
+    private fun saveTrash(t: Map<String, Long>) { trash = t; libId?.takeIf { it != Demo.ID }?.let { repo.setTrash(it, t) }; cachedCounts = null }
+    private fun saveRemoved(r: Set<String>) { removed = r; libId?.takeIf { it != Demo.ID }?.let { repo.setRemoved(it, r) }; cachedCounts = null }
+    fun openTrash() { trashSel = emptySet(); trashOpen = true; markUsed("trash") }
+    fun toggleTrashSel(m: MItem) { trashSel = if (m.id in trashSel) trashSel - m.id else trashSel + m.id }
+    fun trashSelAll() { val all = trashItems.map { it.id }.toSet(); trashSel = if (trashSel.containsAll(all)) emptySet() else all }
+    /** In den Papierkorb: aus allen Ansichten nehmen, die Datei bleibt bis zum Leeren unverändert. */
+    fun moveToTrash(ms: List<MItem>) {
+        val now = System.currentTimeMillis()
+        val ids = ms.filter { !dev.flondy.snapchronik.core.Vault.isPrivate(it) && it.id !in trash }.map { it.id }
+        if (ids.isEmpty()) return
+        saveTrash(trash + ids.associateWith { now })
+        val set = ids.toHashSet()
+        selected = selected - set; fresh = fresh - set
+        viewer?.let { (l, i) -> if (l.any { it.id in set }) { val rest = l.filter { it.id !in set }; viewer = if (rest.isEmpty()) null else rest to i.coerceAtMost(rest.size - 1); if (rest.isEmpty()) slideshow = false } }
+        applyFilter(); if (hidden.any { it in set }) reloadPrivate()
+        toast = "🗑 " + tr("{0} in den Papierkorb verschoben", ids.size)
+    }
+    fun moveSelectedToTrash() = moveToTrash(selectedItems())
+    fun restoreFromTrash(ms: List<MItem>) {
+        val ids = ms.map { it.id }.toHashSet(); val n = trash.keys.count { it in ids }
+        if (n == 0) return
+        saveTrash(trash - ids); trashSel = trashSel - ids; applyFilter(); reloadPrivate()
+        toast = "✓ " + tr("{0} wiederhergestellt", n)
+    }
+    fun restoreTrashSel() = restoreFromTrash(trashItems.filter { it.id in trashSel })
+    fun restoreAllTrash() = restoreFromTrash(trashItems)
+    /** Endgültig löschen. Ordner direkt, Galerie mit Android Bestätigung, PC und Demo nur aus Snap Chronik entfernen. */
+    fun deleteForever(ms: List<MItem>) { val app = getApplication<Application>(); val id = libId ?: return
+        if (ms.isEmpty() || trashBusy) return
+        trashAsk = null
+        val kind = libraries.firstOrNull { it.id == id }?.kind
+        if (id == Demo.ID || ms.all { it.demo >= 0 }) { finishDelete(ms, emptyList()); return }
+        if (kind != "gallery" && kind != "folder") { saveRemoved(removed + ms.map { it.id }); finishDelete(emptyList(), emptyList(), kept = ms.size); return }
+        trashBusy = true
+        viewModelScope.launch {
+            val (done, ask) = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { dev.flondy.snapchronik.core.Vault.deleteOriginals(app, ms) }
+            val sender = if (ask.isNotEmpty() && android.os.Build.VERSION.SDK_INT >= 30)
+                runCatching { android.provider.MediaStore.createDeleteRequest(app.contentResolver, ask.map { it.second }).intentSender }.getOrNull() else null
+            if (sender != null) { galleryPending = ask.map { it.first }; finishDelete(done, emptyList(), toastNow = false); galleryDelete = sender; return@launch }
+            // Android 8 bis 10: direkt versuchen
+            val okOld = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { ask.filter { (_, u) -> runCatching { app.contentResolver.delete(u, null, null) > 0 }.getOrDefault(false) }.map { it.first } }
+            finishDelete(done + okOld, ms.filter { m -> done.none { it.id == m.id } && okOld.none { it.id == m.id } })
+        }
+    }
+    fun deleteTrashSel() = deleteForever(trashItems.filter { it.id in trashSel })
+    fun emptyTrash() = deleteForever(trashItems)
+    /** Rückmeldung der Android Bestätigung (Galerie). */
+    fun galleryDeleteDone(ok: Boolean) {
+        val p = galleryPending; galleryPending = emptyList(); galleryDelete = null
+        if (ok) finishDelete(p, emptyList()) else { trashBusy = false; toast = tr("Löschen abgebrochen") }
+    }
+    private fun finishDelete(done: List<MItem>, failed: List<MItem>, kept: Int = 0, toastNow: Boolean = true) {
+        val id = libId
+        if (done.isNotEmpty()) {
+            val ids = done.map { it.id }.toHashSet()
+            rawIndex?.let { r -> val idx = r.copy(items = r.items.filter { it.id !in ids }); if (id != null && id != Demo.ID) repo.saveIndex(id, idx); index = idx }
+            if (favs.any { it in ids }) { favs = favs - ids; if (id != null && id != Demo.ID) repo.setFavorites(id, favs) }
+            if (albums.any { a -> a.items.any { it in ids } }) saveAlbums(albums.map { a -> a.copy(items = a.items.filter { it !in ids }) })
+            if (hidden.any { it in ids }) saveHidden(hidden - ids)
+            ids.forEach { Thumbs.forget(it) }
+        }
+        val gone = (done.map { it.id } + (trash.keys.filter { it in removed })).toHashSet()
+        if (gone.isNotEmpty()) saveTrash(trash - gone)
+        trashSel = trashSel - gone; trashBusy = false; applyFilter()
+        if (toastNow) toast = when {
+            failed.isNotEmpty() -> "⚠ " + tr("{0} Dateien konnten nicht gelöscht werden", failed.size)
+            kept > 0 -> "✓ " + tr("{0} aus Snap Chronik entfernt, die Dateien am PC bleiben erhalten", kept)
+            else -> "✓ " + tr("{0} endgültig gelöscht", done.size)
+        }
+    }
+
     var tipsAsk by mutableStateOf(false)
     // ---------------- 1.5.0: Was kann Snap Chronik?, interaktive Tipps, Speicherplatz ----------------
     var guideSeen by mutableStateOf(repo.str("guideSeen")?.split(',')?.filter { it.isNotBlank() }?.toSet() ?: emptySet()); private set
@@ -202,7 +291,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     fun goGuide(target: String, act: dev.flondy.snapchronik.ui.Actions?) {
         guideOpen = false; markUsed(target)
         when (target) {
-            "share" -> openShare(); "private" -> act?.openPrivate(); "quest" -> questOpen = true; "reels" -> openReels(); "frame" -> startFrame(); "storage" -> storageOpen = true
+            "share" -> openShare(); "private" -> act?.openPrivate(); "quest" -> questOpen = true; "reels" -> openReels(); "frame" -> startFrame(); "storage" -> storageOpen = true; "trash" -> openTrash()
             "random" -> visibleItems.takeIf { it.isNotEmpty() }?.let { viewer = it to it.indices.random() }
             else -> View.entries.firstOrNull { it.name.lowercase() == target }?.let { view = it }
         }
@@ -440,6 +529,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         index = if (id == Demo.ID) Demo.index() else repo.loadIndex(id) ?: LibIndex(emptyList())
         excludedFolders = if (id == Demo.ID) emptySet() else repo.excludedFolders(id)
         hidden = if (id == Demo.ID) emptySet() else repo.hidden(id)
+        trash = if (id == Demo.ID) emptyMap() else repo.trash(id)
+        removed = if (id == Demo.ID) emptySet() else repo.removed(id)
+        trashSel = emptySet(); trashOpen = false
         folderBrowser = false
         favs = if (id == Demo.ID) emptySet() else repo.favorites(id)
         albums = if (id == Demo.ID) demoAlbums else repo.albums(id); selected = emptySet(); fresh = emptySet()

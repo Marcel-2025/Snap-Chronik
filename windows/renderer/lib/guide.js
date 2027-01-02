@@ -82,6 +82,14 @@
     "storage"
     ],
     [
+    "trash",
+    "🗑️",
+    "Papierkorb",
+    "Gelöschte Bilder und Videos landen erst im Papierkorb und lassen sich wiederherstellen.",
+    "Tipp: Erst wenn du den Papierkorb leerst, werden die Dateien wirklich gelöscht.",
+    "trash"
+    ],
+    [
     "private",
     "🔒",
     "Privater Bereich",

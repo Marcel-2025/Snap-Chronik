@@ -1,0 +1,64 @@
+<de-DE>
+Neu in 1.6.0: Papierkorb
+• Löschen aus der Auswahl und der Großansicht
+• Gelöschtes landet erst im Papierkorb und lässt sich wiederherstellen
+• Papierkorb leeren löscht endgültig, mit Sicherheitsabfrage
+• Einzeln oder alle wiederherstellen
+• Papierkorb auch unter Speicherplatz und in Was kann Snap Chronik?
+</de-DE>
+<en-US>
+New in 1.6.0: Recycle bin
+• Delete from the selection and the large view
+• Deleted items go to the recycle bin first and can be restored
+• Emptying the recycle bin deletes permanently, with a safety prompt
+• Restore one by one or all at once
+• Recycle bin also under Storage and in What can Snap Chronik do?
+</en-US>
+<es-ES>
+Novedades de 1.6.0: Papelera
+• Eliminar desde la selección y la vista grande
+• Lo eliminado va primero a la papelera y se puede restaurar
+• Vaciar la papelera elimina definitivamente, con confirmación
+• Restaurar uno a uno o todo
+• Papelera también en Espacio y en Qué puede hacer Snap Chronik
+</es-ES>
+<fr-FR>
+Nouveautés 1.6.0 : Corbeille
+• Supprimer depuis la sélection et la vue en grand
+• Les éléments supprimés vont d'abord dans la corbeille et se restaurent
+• Vider la corbeille supprime définitivement, avec confirmation
+• Restaurer un par un ou tout
+• Corbeille aussi dans Stockage et dans Que sait faire Snap Chronik
+</fr-FR>
+<it-IT>
+Novità 1.6.0: Cestino
+• Elimina dalla selezione e dalla vista grande
+• Gli elementi eliminati finiscono prima nel cestino e si possono ripristinare
+• Svuotare il cestino elimina definitivamente, con conferma
+• Ripristina uno alla volta o tutto
+• Cestino anche in Spazio e in Cosa sa fare Snap Chronik
+</it-IT>
+<nl-NL>
+Nieuw in 1.6.0: Prullenbak
+• Verwijderen vanuit de selectie en de grote weergave
+• Verwijderde items komen eerst in de prullenbak en zijn terug te zetten
+• Prullenbak leegmaken verwijdert definitief, met bevestiging
+• Een voor een of alles terugzetten
+• Prullenbak ook bij Opslagruimte en in Wat kan Snap Chronik
+</nl-NL>
+<pl-PL>
+Nowość w 1.6.0: Kosz
+• Usuwanie z zaznaczenia i z dużego widoku
+• Usunięte pliki trafiają najpierw do kosza i można je przywrócić
+• Opróżnienie kosza usuwa trwale, z potwierdzeniem
+• Przywracanie pojedynczo lub wszystkich
+• Kosz także w Miejscu i w Co potrafi Snap Chronik
+</pl-PL>
+<pt-PT>
+Novidades 1.6.0: Reciclagem
+• Eliminar a partir da seleção e da vista grande
+• O que eliminas vai primeiro para a reciclagem e pode ser restaurado
+• Esvaziar a reciclagem elimina definitivamente, com confirmação
+• Restaurar um a um ou tudo
+• Reciclagem também em Espaço e em O que faz o Snap Chronik
+</pt-PT>

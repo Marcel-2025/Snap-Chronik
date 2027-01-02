@@ -326,6 +326,21 @@ handle('thumb:native', async (id, ids) => {
   } }));
   return { ok, fail };
 });
+// 1.6.0: Papierkorb leeren – die Dateien kommen in den Windows Papierkorb (dort noch wiederherstellbar) und aus dem Index
+handle('trash:delete', async (id, ids) => {
+  const l = libById(id); const idx = getIndex(id); const want = new Set(Array.isArray(ids) ? ids : []);
+  if (!l || !idx || !want.size) return { ok: [], fail: [...want] };
+  const root = path.resolve(l.root); const ok = []; const fail = [];
+  for (const it of idx.items) {
+    if (!want.has(it.id)) continue; want.delete(it.id);
+    const f = path.resolve(root, ...String(it.rel || '').split('/'));
+    if (!it.rel || !f.startsWith(root + path.sep)) { fail.push(it.id); continue; }
+    try { if (fs.existsSync(f)) await shell.trashItem(f); ok.push(it.id); } catch { fail.push(it.id); }
+  }
+  fail.push(...want);
+  if (ok.length) { const gone = new Set(ok); const next = { ...idx, items: idx.items.filter((x) => !gone.has(x.id)) }; writeJson(indexFile(id), next); indexCache.set(id, next); }
+  return { ok, fail };
+});
 handle('file:show', (id, rel) => { const l = libById(id); if (l) shell.showItemInFolder(path.join(l.root, ...rel.split('/'))); return true; });
 handle('file:open', (id, rel) => { const l = libById(id); if (l) shell.openPath(path.join(l.root, ...rel.split('/'))); return true; });
 handle('cap:shot', async () => {

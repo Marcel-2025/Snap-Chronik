@@ -44,7 +44,7 @@ function makeLib() {
   check(await win.evaluate(() => !document.querySelector('.tipbubble')), 'Tipp kommt nur einmal');
   // --- Was kann Snap Chronik? ---
   await win.evaluate(() => ACT.guide()); await win.waitForTimeout(500);
-  check(await win.evaluate(() => document.querySelectorAll('.guidemodal .gi').length === 15), 'Funktionen-Seite mit 15 Einträgen');
+  check(await win.evaluate(() => document.querySelectorAll('.guidemodal .gi').length === 16), 'Funktionen-Seite mit 16 Einträgen');
   await shot('03_was_kann_snap_chronik');
   await win.click('.guidemodal [data-go=map]'); await win.waitForTimeout(800);
   check(await win.evaluate(() => S.view === 'map' && !document.querySelector('.guidemodal')), 'Ausprobieren springt zur Karte');
